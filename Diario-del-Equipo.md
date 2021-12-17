@@ -1,24 +1,25 @@
-### Nombre del proyecto: decide-full-guadalquivir-1
+# decide-part-mulhacen-1
 
-    grupo X (1, 2 o 3 según corresponda)
+    Grupo 3
     Curso escolar: 2021/2022
     Asignatura: Evolución y gestión de la configuración
 
-### Miembros del grupo (en orden alfabético según apellido):
+# Miembros del equipo:
 
-    Apellidos, nombre
-    Apellidos, nombre
-    Apellidos, nombre
-    Apellidos, nombre
-    Apellidos, nombre
+Miembro  | Implicación [1-10]
+------------- | -------------
+De las Heras Cózar, Adrian  | 10
+Domínguez Quinta, José Antonio  | 10
+Mateos Alex, Pablo  | 10
+Rodríguez Camacho, Daniel  | 10
+Zamudio Amaya, José Antonio  | 10
 
-### Resumen de total de reuniones empleadas en el equipo
+# Resumen de total de reuniones empleadas en el equipo
+ - Total de reuniones: TR
+ - Total de reuniones presenciales: TRP
+ - Total de reuniones virtuales: TRV
+ - Total de tiempo empleado en reuniones presenciales: TTRP
+ - Total de tiempo empleado en reuniones virtuales: TTRP
 
-    Total de reuniones: TR
-    Total de reuniones presenciales: TRP
-    Total de reuniones virtuales: TRV
-    Total de tiempo empleado en reuniones presenciales: TTRP
-    Total de tiempo empleado en reuniones virtuales: TTRP
-
-### Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## ACTA 2021-01
