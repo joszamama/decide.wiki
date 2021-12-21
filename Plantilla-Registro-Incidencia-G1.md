@@ -5,6 +5,8 @@
 - Pasos que me han llevado a encontrarlo (puede incluir captura de pantalla):
   1. ----
   2. ----
+- Se deberá marcar a que grupo le corresponde resolver la incidencia en el apartado correspondiente "Proyecto".
+- El grupo correspondiente procederá a analizar la incidencia y la asignará según su criterio.
 
 
 # Ejemplo de una incidencia
@@ -18,3 +20,4 @@
   3. Intento crear una votación.
   4. Añado las preguntas y el auth de forma exitosa.
   5. Al darle a crear votación, me salta una vista de error.
+- Proyecto: G1
