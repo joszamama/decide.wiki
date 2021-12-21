@@ -1,0 +1,1 @@
+Los Commit que ser realicen deberán seguir la pautas establecidas en esta url: [http://karma-runner.github.io/0.10/dev/git-commit-msg.html](http://karma-runner.github.io/0.10/dev/git-commit-msg.html)
