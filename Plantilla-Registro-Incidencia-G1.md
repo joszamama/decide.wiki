@@ -14,7 +14,7 @@
 
 ### Cuerpo de la Issue:
 - Contexto: Desde la última versión de la aplicación, me salta fallo cada vez que intento crear una votación.
-- Pasos que me han llevado a encontrarlo (puede incluir captura de pantalla):
+- Pasos que me han llevado a encontrarlo:
   1. Entro en Heroku.
   2. Inicio sesión como Administrador.
   3. Intento crear una votación.
