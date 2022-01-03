@@ -6,12 +6,12 @@
     Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del grupo
-Daniel Carrasco Merino
-Álvaro Escalante Castro
-Paula Ferreira Jiménez
-Román Flores Rodríguez
-Beatriz María Llamas Sainz-Pardo
-Aureliano Piqueras Rodríguez
+* Daniel Carrasco Merino
+* Álvaro Escalante Castro
+* Paula Ferreira Jiménez
+* Román Flores Rodríguez
+* Beatriz María Llamas Sainz-Pardo
+* Aureliano Piqueras Rodríguez
 ## Resumen de total de reuniones empleadas en el equipo
 Total de reuniones: 3
 Total de reuniones presenciales: 0
