@@ -3,7 +3,7 @@
 
 * Grupo 1
 * Curso escolar: 2021/2022
-* Asignatura: Evolución y gestión de la configuración
+* Asignatura: Evolución y Gestión de la Configuración
 
 
 ## Miembros del equipo
