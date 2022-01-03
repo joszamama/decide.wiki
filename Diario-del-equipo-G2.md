@@ -1,4 +1,4 @@
-DECIDE-PART-MULHACÉN-2
+# DECIDE-PART-MULHACÉN-2
 
 Grupo 1
 Curso escolar: 2021/2022
