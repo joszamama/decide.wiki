@@ -3,7 +3,7 @@
 
 * Grupo 1
 * Curso escolar: 2021/2022
-* Asignatura: Evolución y gestión de la configuración
+* Asignatura: Evolución y Gestión de la Configuración
 
 
 ## Miembros del equipo
@@ -32,15 +32,15 @@ Piqueras Rodríguez, Aureliano  |  10
 | Escalante Castro, Álvaro  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Ferreira Jiménez, Paula  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Flores Rodríguez, Román   | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Llamas Sainz-Pardo, Beatriz María  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
 | Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-    Nombre-del-equipo: breve descripción de la integración
-    Nombre-del-equipo: breve descripción de la integración
-    Nombre-del-equipo: breve descripción de la integración
+    DECIDE-PART-MULHACÉN-1: breve descripción de la integración
+    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
+    DECIDE-PART-MULHACÉN-3: breve descripción de la integración
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
