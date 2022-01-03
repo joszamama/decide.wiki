@@ -13,11 +13,11 @@
 * Beatriz María Llamas Sainz-Pardo
 * Aureliano Piqueras Rodríguez
 ## Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 3
+* Total de reuniones: 4
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 3
+* Total de reuniones virtuales: 4
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 6h 30min
+* Total de tiempo empleado en reuniones virtuales: 9h 30min
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2021-01
@@ -60,4 +60,16 @@
   * Acuerdo 2021-03-02: Finalización de los nuevos métodos de conteo añadidos y sus respectivos tests.
   * Acuerdo 2021-03-03: Se ha revisado que tanto los métodos añadidos como sus tests funcionan correctamente.
 
-### ACTA 2021-04
+### ACTA 2022-01
+* Asistentes: 
+  * Daniel Carrasco Merino
+  * Álvaro Escalante Castro
+  * Paula Ferreira Jiménez
+  * Román Flores Rodríguez
+  * Beatriz María Llamas Sainz-Pardo
+  * Aureliano Piqueras Rodríguez
+
+* Acuerdos tomados:
+  * Acuerdo 2022-01-01: Identificación y reparto de tareas restantes.
+  * Acuerdo 2022-01-02: Avances en el proyecto. Se ha realizado la implementación en el módulo de voting.
+  * Acuerdo 2022-01-03: Avances en los documentos requeridos. Se ha actualizado el Diario del Equipo y se ha completado parte del Documento del Proyecto. Se han añadido estos documentos en la sección Wiki de GitHub.
