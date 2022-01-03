@@ -1,8 +1,8 @@
 # DECIDE-PART-MULHACÉN-2
 
-Grupo 1
-Curso escolar: 2021/2022
-Asignatura: Evolución y Gestión de la Configuración
+`Grupo 1`
+`Curso escolar: 2021/2022`
+`Asignatura: Evolución y Gestión de la Configuración`
 ## Miembros del grupo
 Daniel Carrasco Merino
 Álvaro Escalante Castro
