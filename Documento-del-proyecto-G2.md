@@ -33,8 +33,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | Ferreira Jiménez, Paula  | Content Cell  | 5  | 96  | 1  | Content Cell  | Implementación del método Imperiali para el recuento de votos y sus correspondientes tests.  |
 | Flores Rodríguez, Román   | 8  | 16  | 316  | 20  | Content Cell  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests.
 Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños.
-Implementación de test extra a los métodos de votación.
-  |
+Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
 | Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
