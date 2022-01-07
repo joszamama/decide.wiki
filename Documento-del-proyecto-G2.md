@@ -24,7 +24,7 @@ Piqueras Rodríguez, Aureliano  |  10
 * Repositorio de código: https://github.com/joszamama/decide.git
 * Sistema desplegado:  
 
-### Indicadores del proyecto
+## Indicadores del proyecto
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -36,7 +36,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
-### Integración con otros equipos:
+### Integración con otros equipos
 
 Nos hemos integrado 3 equipos a la hora de realizar el proyecto y cada uno ha trabajado distintos módulos de Decide, de forma que el proyecto completo quedara cubierto entre todos.
 
@@ -46,7 +46,7 @@ Los cambios añadidos por cada equipo son los siguientes:
     DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
     DECIDE-PART-MULHACÉN-3: breve descripción de la integración
 
-### Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo (800 palabras aproximadamente)
 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
