@@ -1,4 +1,5 @@
 # Plantilla
+### Id: Identificador de la incidencia. Seguirá el patrón I-xxx, siendo la primera I-001.
 ### Título: Descripción a alto nivel de la incidencia
 ### Contenido de la incidencia:
 * Descripción: Descripción detallada del problema
@@ -11,6 +12,7 @@
 
 
 # Ejemplo de incidencia
+### Id: I-001
 ### Título: Fallo al iniciar sesión desde Heroku
 ### Contenido de la incidencia:
 * Descripción: Al intentar iniciar sesión como administrador del sistema desplegado en Heroku, se produce un error de autenticación.
@@ -20,3 +22,9 @@
   * 3- Introducir usuario y contraseña
   * 4- Aparición del error
 * Equipo: G2
+
+
+# Registro de incidencias
+### Id: I-001
+### Título: 
+### Contenido de la incidencia:
