@@ -36,10 +36,14 @@ Piqueras Rodríguez, Aureliano  |  10
 | Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
-### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+### Integración con otros equipos:
 
     DECIDE-PART-MULHACÉN-1: breve descripción de la integración
-    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
+    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han 
+
+afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting 
+
+para que todo funcionara correctamente.
     DECIDE-PART-MULHACÉN-3: breve descripción de la integración
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
