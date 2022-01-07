@@ -3,9 +3,9 @@
 ### Contenido de la incidencia:
 * Descripción: Descripción detallada del problema
 * Recreación: pasos realizados que han dado lugar a encontrar la incidencia. Pueden aparecer capturas de pantalla para aclarar los pasos seguidos:
-  ** 1- ...
-  ** 2- ...
-  ** 3- ...
+  * 1- ...
+  * 2- ...
+  * 3- ...
   
 * Equipo: Equipo de los pertenecientes al proyecto al que se le asigna la incidencia. Dicho equipo es el encargado de resolver la incidencia.
 
@@ -15,8 +15,8 @@
 ### Contenido de la incidencia:
 * Descripción: Al intentar iniciar sesión como administrador del sistema desplegado en Heroku, se produce un error de autenticación.
 * Recreación:
-  ** 1- Abrir el sistema en Heroku
-  ** 2- Acceder a la sección /admin
-  ** 3- Introducir usuario y contraseña
-  ** 4- Aparición del error
+  * 1- Abrir el sistema en Heroku
+  * 2- Acceder a la sección /admin
+  * 3- Introducir usuario y contraseña
+  * 4- Aparición del error
 * Equipo: G2
