@@ -36,7 +36,8 @@ Piqueras Rodríguez, Aureliano  |  10
 | Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
-### Integración con otros equipos
+
+## Integración con otros equipos
 
 Nos hemos integrado 3 equipos a la hora de realizar el proyecto y cada uno ha trabajado distintos módulos de Decide, de forma que el proyecto completo quedara cubierto entre todos.
 
