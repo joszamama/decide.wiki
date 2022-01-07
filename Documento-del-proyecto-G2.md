@@ -38,11 +38,12 @@ Piqueras Rodríguez, Aureliano  |  10
 
 ### Integración con otros equipos:
 
+Nos hemos integrado 3 equipos a la hora de realizar el proyecto y cada uno ha trabajado distintos módulos de Decide, de forma que el proyecto completo quedara cubierto entre todos.
+
+Los cambios añadidos por cada equipo son los siguientes:
+
     DECIDE-PART-MULHACÉN-1: breve descripción de la integración
-    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han 
-
-afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting 
-
+    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting 
 para que todo funcionara correctamente.
     DECIDE-PART-MULHACÉN-3: breve descripción de la integración
 
