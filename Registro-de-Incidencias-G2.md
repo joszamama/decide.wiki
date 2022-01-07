@@ -17,10 +17,10 @@
 ### Contenido de la incidencia:
 * Descripción: Al intentar iniciar sesión como administrador del sistema desplegado en Heroku, se produce un error de autenticación.
 * Recreación:
-  * 1. Abrir el sistema en Heroku
-  * 2. Acceder a la sección /admin
-  * 3. Introducir usuario y contraseña
-  * 4. Aparición del error
+  * 1- Abrir el sistema en Heroku
+  * 2- Acceder a la sección /admin
+  * 3- Introducir usuario y contraseña
+  * 4- Aparición del error
 * Equipo: G2
 
 
@@ -28,8 +28,8 @@
 ### Id: I-001
 ### Título: Tests del método "Imperiali"
 ### Contenido de la incidencia:
-*Descripción: Cuando se intenta hacer un testeo del método "Imperiali" este devuelve un error al realizarse la carga de datos, estos no se cargan como es esperado, además es necesario incluir un punto en los numeros <999.
-*Recreación:
-  * 1. Creo un test del metodo imperiali en postproc
-  * 2. Al compararlo no es igual el dato introducido al esperado
+* Descripción: Cuando se intenta hacer un testeo del método "Imperiali" este devuelve un error al realizarse la carga de datos, estos no se cargan como es esperado, además es necesario incluir un punto en los numeros <999.
+* Recreación:
+  * 1- Creo un test del metodo imperiali en postproc
+  * 2- Al compararlo no es igual el dato introducido al esperado
 * Equipo: G2
