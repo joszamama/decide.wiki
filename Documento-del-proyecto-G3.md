@@ -12,9 +12,9 @@
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-    DECIDE-PART-MULHACÉN-1: breve descripción de la integración
-    DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
-    DECIDE-PART-MULHACÉN-3: breve descripción de la integración
+    - decide-part-mulhacen-1: añaden funcionalidad en el módulo de autenticación y realizan traducción de la aplicación.
+    - decide-part-mulhacen-2: añaden nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
+    - decide-part-mulhacen-3: añadimos 3 diferentes funcionalidades en el módulo de Votación acompañadas de sus interfaces del módulo de Cabina de Votación.
 
 ### Resumen ejecutivo (800 palabras aproximadamente)
 
