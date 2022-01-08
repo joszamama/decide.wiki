@@ -65,6 +65,7 @@ A través de esta herramienta hemos hecho varias reuniones de seguimiento y de p
 En la puesta en marcha decidimos documentarnos sobre que métodos de conteo de votaciones podíamos añadir y/o crear algún nuevo método de votación.
 
 Se decidió usar los siguientes métodos.
+
 Metodo de la ley D`Hont: La ley d'Hondt es una compleja fórmula matemática que reparte los escaños dentro de una circunscripción de manera proporcional. Para formar parte de ese reparto, y según la ley electoral española (la Loreg), las candidaturas deben haber obtenido al menos un tres por ciento del voto total en dicha demarcación.
 Si no lo alcanzan, son excluidas.
 Una vez finalizada la votación y realizado el recuento, comienza el reparto de escaños siguiendo el sistema d'Hondt. Las candidaturas se ordenan de mayor a menor según el número de votos y excluyendo a aquellas que no han conseguido superar la barrera del tres por ciento. Después, ese número total de votos de cada candidatura se divide por 2, por 3, por 4 y así sucesivamente, tantas veces como escaños haya. Los cocientes más altos serán aquellos a los que se les asigne un escaño.
