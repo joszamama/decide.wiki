@@ -103,6 +103,8 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
+Para la contabilización de horas, hemos utilizado la herramienta clockify. Esta funciona como un contador de tiempo que se activa cuando el usuario lo pulsa manualmente. También, en caso de que a algún miembro se le haya olvidado activarlo algún día, siempre se puede poner manualmente la fecha y las horas. Además de contar horas, puedes crear proyectos y asignarle una tarea a esas horas. La herramienta incluye un sistema que permite sacar reportes y gráficas de todo el proyecto y de los miembros que tú escojas en varios formatos.
+
 ### Ejercicio de propuesta de cambio
 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
