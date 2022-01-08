@@ -2,12 +2,11 @@
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Carrasco Merino, Daniel  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Escalante Castro, Álvaro  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Ferreira Jiménez, Paula  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Flores Rodríguez, Román   | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
-| Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Brenes Lozano, Francisco José  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Luna Atienza, Ismael  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Paz Rivera, Roberto  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Sánchez González, Rodrigo   | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Rodríguez Terrón, Gonzalo  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
