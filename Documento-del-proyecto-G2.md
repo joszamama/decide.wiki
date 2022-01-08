@@ -114,7 +114,7 @@ Para la comunicación, empleamos una aplicación llamada Discord. En esta hacía
 Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plataforma Whatsapp, ya que es la más accesible para todos. También disponemos de un grupo con el resto de coordinadores de los grupos con los que decidimos integrarnos.
 
 
-Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más asignaturas, podemos escribir todos a la vez, y lo más importante de todos, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
+Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más proyectos, podemos escribir todos a la vez, y lo más importante de todo, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
