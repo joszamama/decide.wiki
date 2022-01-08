@@ -113,8 +113,9 @@ Para la comunicación, empleamos una aplicación llamada Discord. En esta hacía
 
 Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plataforma Whatsapp, ya que es la más accesible para todos. También disponemos de un grupo con el resto de coordinadores de los grupos con los que decidimos integrarnos.
 
-
 Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más proyectos, podemos escribir todos a la vez, y lo más importante de todo, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
+
+Usamos GitHub como herramienta para el control de versiones. Con ella tenemos control del repositorio y de los commits realizados por cada usuario. Hay un único repositorio para los 3 grupos de la integración. Para la estrategia de ramas, hay un único master y un develop, de develop sale una rama para cada grupo. La rama saliente para cada grupo sería nuestro "master", de ella sale GX-develop, y a partir de ahí son GX-features o GX-tests. Hemos decidido organizarnos así ya que es más sencillo de registrar los cambios realizados. Si hubiesemos utilizado el uvus de cada miembro del equipo, no sabríamos concretamente qué _issue _están cubriendo solo con mirar el nombre de las ramas, y ya que somos 3 equipos en el mismo repositorio, hay que dejarlo todo lo más claro posible. La rama de master está integrada con jenkins, con lo cual hay que arreglar todos los fallos antes de subir algo.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
