@@ -117,6 +117,9 @@ Para la comunicación, empleamos una aplicación llamada Discord. En esta hacía
 
 Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plataforma Whatsapp, ya que es la más accesible para todos. También disponemos de un grupo con el resto de coordinadores de los grupos con los que decidimos integrarnos.
 
+
+Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más asignaturas, podemos escribir todos a la vez, y lo más importante de todos, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
+
 ### Ejercicio de propuesta de cambio
 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
