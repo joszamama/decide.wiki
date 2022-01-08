@@ -107,10 +107,6 @@ Solo hemos tenido que añadir en el modelo de visualización los atributos que p
 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
-
 Para la contabilización de horas, hemos utilizado la herramienta clockify. Esta funciona como un contador de tiempo que se activa cuando el usuario lo pulsa manualmente. También, en caso de que a algún miembro se le haya olvidado activarlo algún día, siempre se puede poner manualmente la fecha y las horas. Además de contar horas, puedes crear proyectos y asignarle una tarea a esas horas. La herramienta incluye un sistema que permite sacar reportes y gráficas de todo el proyecto y de los miembros que tú escojas en varios formatos.
 
 Para la comunicación, empleamos una aplicación llamada Discord. En esta hacíamos reuniones virtuales, ya que no hemos podido realizar ninguna presencial. Es una herramienta que nos permite tener canales de texto, canales de voz, y además se puede compartir pantalla, lo cual es muy útil cuando alguien tiene algún problema o está haciendo pruebas y los demás le están ayudando. Las reuniones virtuales son necesarias debido al contexto de pandemia en la que nos encontramos.
@@ -119,6 +115,12 @@ Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plat
 
 
 Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más asignaturas, podemos escribir todos a la vez, y lo más importante de todos, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
+
+### Entorno de desarrollo (800 palabras aproximadamente)
+
+debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+
 
 ### Ejercicio de propuesta de cambio
 
