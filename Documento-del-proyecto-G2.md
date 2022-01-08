@@ -105,6 +105,8 @@ debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 Para la contabilización de horas, hemos utilizado la herramienta clockify. Esta funciona como un contador de tiempo que se activa cuando el usuario lo pulsa manualmente. También, en caso de que a algún miembro se le haya olvidado activarlo algún día, siempre se puede poner manualmente la fecha y las horas. Además de contar horas, puedes crear proyectos y asignarle una tarea a esas horas. La herramienta incluye un sistema que permite sacar reportes y gráficas de todo el proyecto y de los miembros que tú escojas en varios formatos.
 
+Para la comunicación, empleamos una aplicación llamada Discord. En esta hacíamos reuniones virtuales, ya que no hemos podido realizar ninguna presencial. Es una herramienta que nos permite tener canales de texto, canales de voz, y además se puede compartir pantalla, lo cual es muy útil cuando alguien tiene algún problema o está haciendo pruebas y los demás le están ayudando. Las reuniones virtuales son necesarias debido al contexto de pandemia en la que nos encontramos.
+
 ### Ejercicio de propuesta de cambio
 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
