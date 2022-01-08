@@ -107,6 +107,8 @@ Para la contabilización de horas, hemos utilizado la herramienta clockify. Esta
 
 Para la comunicación, empleamos una aplicación llamada Discord. En esta hacíamos reuniones virtuales, ya que no hemos podido realizar ninguna presencial. Es una herramienta que nos permite tener canales de texto, canales de voz, y además se puede compartir pantalla, lo cual es muy útil cuando alguien tiene algún problema o está haciendo pruebas y los demás le están ayudando. Las reuniones virtuales son necesarias debido al contexto de pandemia en la que nos encontramos.
 
+Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plataforma Whatsapp, ya que es la más accesible para todos. También disponemos de un grupo con el resto de coordinadores de los grupos con los que decidimos integrarnos.
+
 ### Ejercicio de propuesta de cambio
 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
