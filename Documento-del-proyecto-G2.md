@@ -53,7 +53,46 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+Decide, es una plataforma de voto, este es un proyecto realizado de manera educativa por la Universidad de Sevilla, en la asignatura Evolución y Gestión de la configuración.
+Este proyecto está basado en el lenguaje de programación Python, construido bajo el Framework proporcionado por Django, este se basa en una arquitectura en base de datos(esta base de datos es aportada por postgres) conectada de manera bidireccional con los modelos, los cuales interactúan con las vistas de manera bidireccional ya que estas también influirán en el modelo, y con las plantillas que aportan la funcionalidad y se comunica con el buscador web y este con las vistas.
+Se ha realizado un proceso de builds e integración continua mediante la aplicación de jenkins, notificándose de cada nuevo cambio en cualquier rama del proyecto al administrador y realizandose tests automáticos por cada build.
+Para la gestión del código fuente y la integración entre grupos hemos usado github, el cual nos dota de herramientas de ramificación de proyecto, así hemos podido trabajar los diferentes subgrupos bajo un mismo repositorio común. También hemos usado sus herramientas de mergeo para poder unificar las funcionalidades añadidas, y la herramienta de clonación para hacer testeos en otro repositorio sin generar problemas de dependencias en el repositorio común. También hemos usado las herramientas de estadísticas ofrecidas por github para hacer un análisis cuantitativo de la importancia individual y el impacto de cada miembro en el código. El análisis de horas realizadas en el proyecto se ha realizado con herramientas externas de conteo de tiempo como Clockify.
+La aplicación Decide tiene diferentes módulos para realizar el proceso de votación(votings, postproc, visualicer, admin ...), todos estos a su vez tienen submódulos donde se crea la funcionalidad según el modelo de Django.
+
+Nuestro subgrupo de trabajo propuso la idea de realizar nuevos métodos de conteo de votos y un muestreo de estos resultados a tiempo real. Esto se traduce en que solo hemos tenido que modificar los módulos de "Votings", "Postproc" y "Visualizer.
+Para trabajar entre nuestro subgrupo hemos usado la misma tecnologia que la explicada previamente, añadiendo que para realizar reuniones a tiempo real, y evitando el contacto en persona por la situación actual hemos usado Discord. 
+A través de esta herramienta hemos hecho varias reuniones de seguimiento y de puesta en marcha.
+En la puesta en marcha decidimos documentarnos sobre que métodos de conteo de votaciones podíamos añadir y/o crear algún nuevo método de votación.
+
+Se decidió usar los siguientes métodos.
+Metodo de la ley D`Hont: La ley d'Hondt es una compleja fórmula matemática que reparte los escaños dentro de una circunscripción de manera proporcional. Para formar parte de ese reparto, y según la ley electoral española (la Loreg), las candidaturas deben haber obtenido al menos un tres por ciento del voto total en dicha demarcación.
+Si no lo alcanzan, son excluidas.
+Una vez finalizada la votación y realizado el recuento, comienza el reparto de escaños siguiendo el sistema d'Hondt. Las candidaturas se ordenan de mayor a menor según el número de votos y excluyendo a aquellas que no han conseguido superar la barrera del tres por ciento. Después, ese número total de votos de cada candidatura se divide por 2, por 3, por 4 y así sucesivamente, tantas veces como escaños haya. Los cocientes más altos serán aquellos a los que se les asigne un escaño.
+
+Metodo de Sainte Lague: Usado en países como Alemania, Noruega, Suecia o Dinamarca, el método Sainte-Laguë o método Webster asigna escaños de manera similar a la Ley D'Hondt, es decir, divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción, pero en este caso sólo utiliza como divisores los número impares (1, 3, 5...). De esta manera, la preponderancia de los partidos con más votos a medida que consiguen escaños no es tan drástica como en el caso de la Ley D'Hondt. Así habría sido el reparto de escaños en las pasadas elecciones generales siguiendo el método de los divisores impares.
+
+
+Metodo de Imperialli: Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
+La oficina electoral luego divide sucesivamente por 2, 3, 4, etc., la figura electoral de cada una de las listas y ordena los cocientes por orden de importancia hasta un número total de cocientes igual al de los miembros.
+
+La distribución entre las listas se efectúa asignando a cada lista tantos escaños como su cifra electoral haya proporcionado cocientes iguales o superiores al último cociente útil. Este último cociente, que da derecho a un escaño, se denomina divisor electoral.
+
+Metodo de Huntington Hill: El método de reparto de Huntington-Hill asigna escaños al encontrar un divisor D modificado tal que el cociente de prioridad de cada distrito (su población dividida por D ), utilizando la media geométrica de la cuota inferior y superior para el divisor, arroje el número correcto de escaños que minimiza las diferencias porcentuales en el tamaño de los distritos electorales. 
+Cuando se visualiza como un sistema electoral proporcional , es efectivamente un método de promedios más altos de representación proporcional de listas de partidos en el que los divisores están dados por { D = { sqrt {n (n + 1)}}} , siendo n el número de escaños que se asigna actualmente a un estado o partido en el proceso de reparto (la cuota inferior) y n  + 1 es el número de escaños que tendría el estado o partido si se le asignara a la lista del partido (la cuota superior ). Aunque ninguna legislatura utiliza este método de distribución para asignar escaños a los partidos después de una elección, se consideró para las elecciones de la Cámara de los Lores en virtud del desafortunado proyecto de ley de reforma de la Cámara de los Lores .
+Metodo de Hamilton: El Método de Hamilton o Método de Vinton es un método que se emplea para repartir los escaños de un Parlamento o Asamblea. Se trata de un método no proporcional, ya que dependiendo de la provincia se necesitará un número diferente de votos para obtener un escaño.
+En España, para el Congreso de los Diputados es necesario repartir proporcionalmente 248 escaños entre las provincias del país, según su población (véase Asignación de escaños).
+
+En las elecciones del 3 de marzo de 1996 el censo total de España fue de 31.955.956 habitantes con derecho a voto. El censo de votantes de Madrid era de 4.145.316 La porción representativa de Madrid es:
+4.145.316/31.955.956=0.1297
+Para repartir 248 escaños, a Madrid le corresponderían 0,1297×248 = 32.17 escaños.
+
+Una vez realizada esta primera asignación, repartiríamos los escaños restantes empezando por aquellas provincias en las que la parte decimal de la división sea mayor, hasta alcanzar los 248 escaños totales.
+Metodo creado de BipartishanShip:
+
+Estos métodos se crean dentro de postprocesado y se elevan a la vista de votings añadiendo los nuevos tipos al modelo para que aparezcan los nuevos métodos de conteo.
+
+Para la parte de visualización, el trabajo ha sido más rápido, dentro de visualizer queríamos que apareciesen el numero de votos que se han hecho, como ha sido el reparto de escaños(esto es ha añadido como un atributo más al modelo de votings) y que método se ha utilizado.
+Solo hemos tenido que añadir en el modelo de visualización los atributos que previamente añadimos a votings por lo tanto mostrarlo en su visualización ha sido fácil.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
