@@ -59,6 +59,17 @@ Los cambios añadidos por cada equipo son los siguientes:
 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
+Para la realización del proyecto nos hemos integrado con otros dos equipos, de forma que pudiéramos abarcar prácticamente todos los módulos de Decide sin muchos problemas. Tras entender bien y controlar el uso del sistema que se nos ofrece para mejorar, decidimos que trabajaríamos distintos módulos por equipo. 
+A pesar de esto, hemos tenido que llevar a cabo una buena y constante integración entre todos los equipos del proyecto, ya que para que todo lo implementado en nuestros equipos funcionara correctamente, ha sido necesario tocar otros módulos, teniendo cuidado de no pisar el trabajo hecho por los miembros de otros equipos.
+
+Nuestro equipo de trabajo se ha encargado de mejorar los módulos de post procesado y visualización, ambos módulos muy importantes en Decide a la hora de realizar las votaciones.
+
+El módulo de post procesado, también conocido como cabina, es la interfaz desde la que se vota. Dicho subsistema es el encargado de mostrar todo lo relacionado con la votación como tal y mientras más intuitiva sea su interfaz más facilitará su uso.
+En este módulo hemos añadido nuevos métodos para el recuento de votos, de forma que hubiera más variedad al hacer nuevas votaciones.
+
+El módulo de visualización se encarga de usar los datos generados por post procesado tras hacer una votación para mostrarlos de distintas formas, como tablas y gráficas.
+En nuestro caso, nosotros hemos hecho que, tras hacer una votación, se muestre el número de escaños asignados y el método de recuento de votos que se ha seleccionado.
+
 ### Descripción del sistema
 
 Decide, es una plataforma de voto, este es un proyecto realizado de manera educativa por la Universidad de Sevilla, en la asignatura Evolución y Gestión de la configuración.
