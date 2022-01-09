@@ -116,10 +116,24 @@ Para coordinar las fechas de las distintas reuniones, decidimos utilizar la plat
 Para realizar la documentación utilizamos Google Drive, ya que la hemos utilizado para más proyectos, podemos escribir todos a la vez, y lo más importante de todo, podemos escribir sin pisarnos entre nosotros. En la wiki de GitHub, a la hora de escribir, si guardas mientras otra persona está también escribiendo, seguramente tu progreso se vaya a perder ya que el otro miembro también guardará al terminar. De esta forma el trabajo se vuelve más eficiente, ya que podemos hacer un reparto de puntos sin tener conflictos.
 
 Usamos GitHub como herramienta para el control de versiones. Con ella tenemos control del repositorio y de los commits realizados por cada usuario. Hay un único repositorio para los 3 grupos de la integración. Para la estrategia de ramas, hay un único master y un develop, de develop sale una rama para cada grupo. La rama saliente para cada grupo sería nuestro "master", de ella sale GX-develop, y a partir de ahí son GX-features o GX-tests. Hemos decidido organizarnos así ya que es más sencillo de registrar los cambios realizados. Si hubiesemos utilizado el uvus de cada miembro del equipo, no sabríamos concretamente qué _issue _están cubriendo solo con mirar el nombre de las ramas, y ya que somos 3 equipos en el mismo repositorio, hay que dejarlo todo lo más claro posible. La rama de master está integrada con jenkins, con lo cual hay que arreglar todos los fallos antes de subir algo.
+Se ha realizado la integración continua mediante github actions, esto nos permite siempre tener un build de cada nueva feature que se le añada a nuestro proyecto, y un control de auto testeo de cual es el estado actual de nuestra aplicación.
+
+Vamos a explicar como es el proceso de plantear un cambio y realizarlo en nuestro proyecto:
+ 1-Se plantea el cambio a realizar y se estudia cual es su impacto en código y cuales serían las dependencias.
+ 2-Se comunica al grupo que feature se piensa añadir y se realiza una aprobación entre todos los miembros del grupo.
+ 3-Se crea una Issue en el tablero de github y se asigna(n) el(los) miembro(s) para la realización de la tarea.
+ 4-Se le añade a la vista correspondiente la nueva feature, con el objetivo de poder pasar el nuevo atributo a la funcionalidad y poder empezar a trabajar con el.
+ 5-Se estudia si es necesario añadir este atributo a algún otro modelo relacionado.
+ 6-Se añade la funcionalidad en el modelo y sus dependencias necesarias.
+ 7-Se cambia el estado de trabajo en el tablero de github.
+ 8-Se añade una tarea de testeo para el nuevo método, asignando a un miembro diferente al que realizó la funcionalidad.
+ 9-El miembro tester deberá realizar los tests, el minimo numero sera de 5, y el minimo coverage del 70%, buscandose probar casos positivos y casos negativos.
+10-Una vez realizados los tests y dando los resultados esperados podremos dar por realizado finalmente el trabajo
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 
 
