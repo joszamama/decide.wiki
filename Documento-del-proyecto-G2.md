@@ -28,12 +28,12 @@ Piqueras Rodríguez, Aureliano  |  10
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Carrasco Merino, Daniel  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Escalante Castro, Álvaro  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Carrasco Merino, Daniel  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Sainte Lague para el recuento de votos |
+| Escalante Castro, Álvaro  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Hamilton para el recuento de votos  |
 | Ferreira Jiménez, Paula  | Content Cell  | 11  | 476  | 10  | 3  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 8  | 16  | 316  | 20  | 1  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
-| Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Bipartitanship para el recuento de votos  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Enlaces a evidencias
@@ -95,30 +95,30 @@ Una vez finalizada la votación y realizado el recuento, comienza el reparto de 
  * **Método de Imperialli**: Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
 La oficina electoral luego divide sucesivamente por 2, 3, 4, etc., la figura electoral de cada una de las listas y ordena los cocientes por orden de importancia hasta un número total de cocientes igual al de los miembros.
 
-La distribución entre las listas se efectúa asignando a cada lista tantos escaños como su cifra electoral haya proporcionado cocientes iguales o superiores al último cociente útil. Este último cociente, que da derecho a un escaño, se denomina divisor electoral.
+ La distribución entre las listas se efectúa asignando a cada lista tantos escaños como su cifra electoral haya proporcionado cocientes iguales o superiores al último cociente útil. Este último cociente, que da derecho a un escaño, se denomina divisor electoral.
 
  * **Método de Huntington Hill**: El método de reparto de Huntington-Hill asigna escaños al encontrar un divisor D modificado tal que el cociente de prioridad de cada distrito (su población dividida por D ), utilizando la media geométrica de la cuota inferior y superior para el divisor, arroje el número correcto de escaños que minimiza las diferencias porcentuales en el tamaño de los distritos electorales. 
 Cuando se visualiza como un sistema electoral proporcional , es efectivamente un método de promedios más altos de representación proporcional de listas de partidos en el que los divisores están dados por { D = { sqrt {n (n + 1)}}} , siendo n el número de escaños que se asigna actualmente a un estado o partido en el proceso de reparto (la cuota inferior) y n  + 1 es el número de escaños que tendría el estado o partido si se le asignara a la lista del partido (la cuota superior ). Aunque ninguna legislatura utiliza este método de distribución para asignar escaños a los partidos después de una elección, se consideró para las elecciones de la Cámara de los Lores en virtud del desafortunado proyecto de ley de reforma de la Cámara de los Lores .
 Metodo de Hamilton: El Método de Hamilton o Método de Vinton es un método que se emplea para repartir los escaños de un Parlamento o Asamblea. Se trata de un método no proporcional, ya que dependiendo de la provincia se necesitará un número diferente de votos para obtener un escaño.
 En España, para el Congreso de los Diputados es necesario repartir proporcionalmente 248 escaños entre las provincias del país, según su población (véase Asignación de escaños).
 
-En las elecciones del 3 de marzo de 1996 el censo total de España fue de 31.955.956 habitantes con derecho a voto. El censo de votantes de Madrid era de 4.145.316 La porción representativa de Madrid es:
+ En las elecciones del 3 de marzo de 1996 el censo total de España fue de 31.955.956 habitantes con derecho a voto. El censo de votantes de Madrid era de 4.145.316 La porción representativa de Madrid es:
 4.145.316/31.955.956=0.1297
 Para repartir 248 escaños, a Madrid le corresponderían 0,1297×248 = 32.17 escaños.
 
-Una vez realizada esta primera asignación, repartiríamos los escaños restantes empezando por aquellas provincias en las que la parte decimal de la división sea mayor, hasta alcanzar los 248 escaños totales.
+ Una vez realizada esta primera asignación, repartiríamos los escaños restantes empezando por aquellas provincias en las que la parte decimal de la división sea mayor, hasta alcanzar los 248 escaños totales.
 
  * **Método Bipartitanship**: El bipartidismo, tal como su nombre indica es un sistema de partidos que favorece la aparición de dos grupos parlamentarios (gobierno y oposición) y excluye a las opciones minoritarias o menos votadas, realizando el reparto de escaños entre estas dos opciones y dejando al resto fuera del reparto. Existen dos tipos de bipartidismo: 
    * Perfecto: se obtiene representación de dos grupos políticos y excluye a terceros mediante la asignación de votos. Ejemplo: Estados Unidos
    * Imperfecto: dos grupos políticos van alternando su posición como gobierno y oposición cada cierto tiempo, pero terceros partidos pueden tener relevancia, aunque no lleguen a tener poder. Ejemplo: España (1989-2015). 
 
-El modelo de bipartidismo imperfecto es un ejemplo típico de la aplicación de la ley d'Hondt de recuento de votos, por lo que en este método simularemos el bipartidismo perfecto.
+ El modelo de bipartidismo imperfecto es un ejemplo típico de la aplicación de la ley d'Hondt de recuento de votos, por lo que en este método simularemos el bipartidismo perfecto.
 Para ello, en primer lugar se ordenan los votos obtenidos por cada opción de mayor a menor, para posteriormente obtener la proporción de peso de cada voto dividiendo el número de escaños a repartir entre la suma de votos de las dos primeras opciones de la lista (opciones mayoritarias). 
-Una vez obtenidos el número de votos de cada una de estas opciones y la proporción de peso se multiplican para obtener el número de escaños a asignar. A continuación se realiza la asignación de escaños y se comprueba que no quede ninguno sin asignar, en cuyo caso se le otorga a la opción mas votada.
+ Una vez obtenidos el número de votos de cada una de estas opciones y la proporción de peso se multiplican para obtener el número de escaños a asignar. A continuación se realiza la asignación de escaños y se comprueba que no quede ninguno sin asignar, en cuyo caso se le otorga a la opción mas votada.
 De esta manera nos aseguramos que todos los votos estén asignados, que la primera opción tenga mayoría sobre la segunda y que el resto de opciones no obtengan ningún escaño.
 
-Estos métodos se crean dentro de postprocesado y se elevan a la vista de votings añadiendo los nuevos tipos al modelo para que aparezcan los nuevos métodos de conteo.
 
+Estos métodos se crean dentro de postprocesado y se elevan a la vista de votings añadiendo los nuevos tipos al modelo para que aparezcan los nuevos métodos de conteo.
 
 
 Para la parte de visualización, el trabajo ha sido más rápido, dentro de visualizer queríamos que apareciesen el numero de votos que se han hecho, como ha sido el reparto de escaños(esto es ha añadido como un atributo más al modelo de votings) y que método se ha utilizado.
