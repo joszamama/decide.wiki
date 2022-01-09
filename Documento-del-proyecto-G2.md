@@ -30,7 +30,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Carrasco Merino, Daniel  | 15  | 12  | 340  | 6  | 6  | Implementación del método Sainte Lague para el recuento de votos. |
 | Escalante Castro, Álvaro  | 14,5  | 11  | 206  | 6  | 6  | Implementación del método Hamilton para el recuento de votos.  |
-| Ferreira Jiménez, Paula  | 14,25  | 11  | 476  | 10  | 6  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
+| Ferreira Jiménez, Paula  | 14,25  | 16  | 477  | 10  | 6  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 16  | 28| 849 | 20  | 7  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | 14.4  | 5  | 206  | 6  | 6  | Implementación del método D’Hont para el recuento de votos. Creación de varios tests.  |
 | Piqueras Rodríguez, Aureliano  | 12.5  | 18  | 254  | 7  | 10  | Implementación del método Bipartitanship para el recuento de votos.  |
