@@ -34,7 +34,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | Flores Rodríguez, Román   | 16  | 28| 849 | 20  | 7  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | 14.4  | 5  | 206  | 6  | 6  | Implementación del método D’Hont para el recuento de votos. Creación de varios tests.  |
 | Piqueras Rodríguez, Aureliano  | 12.5  | 18  | 254  | 7  | 10  | Implementación del método Bipartitanship para el recuento de votos.  |
-| TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
+| TOTAL | 86.65 | 85 | 2331 |	55 | 41 | Descripción breve |
 
 ### Enlaces a evidencias
  * Daniel Carrasco Merino: https://clockify.me/shared/61db0343560323066494cc99
