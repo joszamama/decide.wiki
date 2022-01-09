@@ -28,8 +28,8 @@ Piqueras Rodríguez, Aureliano  |  10
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Carrasco Merino, Daniel  | Content Cell  | 12  | 340  | Content Cell  | Content Cell  | Implementación del método Sainte Lague para el recuento de votos. |
-| Escalante Castro, Álvaro  | Content Cell  | 11  | 206  | 6  | Content Cell  | Implementación del método Hamilton para el recuento de votos.  |
+| Carrasco Merino, Daniel  | 15  | 12  | 340  | 6  | 6  | Implementación del método Sainte Lague para el recuento de votos. |
+| Escalante Castro, Álvaro  | Content Cell  | 11  | 206  | 6  | 6  | Implementación del método Hamilton para el recuento de votos.  |
 | Ferreira Jiménez, Paula  | 14  | 11  | 476  | 10  | 6  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 16  | 28| 849 | 20  | 7  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | 14.4  | 3  | 196  | 6  | 6  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
@@ -37,7 +37,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Enlaces a evidencias
- * Daniel Carrasco Merino: 
+ * Daniel Carrasco Merino: https://clockify.me/shared/61db0343560323066494cc99
  * Álvaro Escalante Castro: 
  * Paula Ferreira Jiménez: https://clockify.me/shared/61db0199c37dac6fb4548501
  * Román Flores Rodríguez: 
@@ -93,8 +93,9 @@ Una vez finalizada la votación y realizado el recuento, comienza el reparto de 
  * **Método de Sainte Lague**: Usado en países como Alemania, Noruega, Suecia o Dinamarca, el método Sainte-Laguë o método Webster asigna escaños de manera similar a la Ley D'Hondt, es decir, divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción, pero en este caso sólo utiliza como divisores los número impares (1, 3, 5...). De esta manera, la preponderancia de los partidos con más votos a medida que consiguen escaños no es tan drástica como en el caso de la Ley D'Hondt. Así habría sido el reparto de escaños en las pasadas elecciones generales siguiendo el método de los divisores impares.
 
 
- * **Método de Imperialli**: Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
-La oficina electoral luego divide sucesivamente por 2, 3, 4, etc., la figura electoral de cada una de las listas y ordena los cocientes por orden de importancia hasta un número total de cocientes igual al de los miembros.
+ * **Método de Imperialli**: La cuota Imperiali o cociente Imperiali es una fórmula utilizada en sistemas de representación proporcional que representa el número de votos requeridos para obtener un escaño. Se utiliza en sistemas electorales de voto único transferible o en sistemas de representación proporcional por listas electorales que utilizan el método del resto mayor.
+Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
+La oficina electoral luego divide esos votos por el numero de escaños a repartir más 2. De esa manera obtenemos los escaños a repartir para cada opción. Luego se (primeros la figura electoral de cada una de las listas y ordena los cocientes por orden de importancia hasta un número total de cocientes igual al de los miembros.)
 
  La distribución entre las listas se efectúa asignando a cada lista tantos escaños como su cifra electoral haya proporcionado cocientes iguales o superiores al último cociente útil. Este último cociente, que da derecho a un escaño, se denomina divisor electoral.
 
