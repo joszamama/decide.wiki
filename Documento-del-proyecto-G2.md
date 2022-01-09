@@ -138,15 +138,25 @@ Usamos GitHub como herramienta para el control de versiones. Con ella tenemos co
 Se ha realizado la integración continua mediante github actions, esto nos permite siempre tener un build de cada nueva feature que se le añada a nuestro proyecto, y un control de auto testeo de cual es el estado actual de nuestra aplicación.
 
 Vamos a explicar como es el proceso de plantear un cambio y realizarlo en nuestro proyecto:
+
  1-Se plantea el cambio a realizar y se estudia cual es su impacto en código y cuales serían las dependencias.
+
  2-Se comunica al grupo que feature se piensa añadir y se realiza una aprobación entre todos los miembros del grupo.
+
  3-Se crea una Issue en el tablero de github y se asigna(n) el(los) miembro(s) para la realización de la tarea.
+
  4-Se le añade a la vista correspondiente la nueva feature, con el objetivo de poder pasar el nuevo atributo a la funcionalidad y poder empezar a trabajar con el.
+
  5-Se estudia si es necesario añadir este atributo a algún otro modelo relacionado.
+
  6-Se añade la funcionalidad en el modelo y sus dependencias necesarias.
+
  7-Se cambia el estado de trabajo en el tablero de github.
+
  8-Se añade una tarea de testeo para el nuevo método, asignando a un miembro diferente al que realizó la funcionalidad.
+
  9-El miembro tester deberá realizar los tests, el minimo numero sera de 5, y el minimo coverage del 70%, buscandose probar casos positivos y casos negativos.
+
 10-Una vez realizados los tests y dando los resultados esperados podremos dar por realizado finalmente el trabajo
 
 
