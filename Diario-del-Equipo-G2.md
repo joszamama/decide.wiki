@@ -17,7 +17,7 @@
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 12h 00min
+* Total de tiempo empleado en reuniones virtuales: 13h 30min
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2021-01
@@ -86,4 +86,5 @@
 * Acuerdos tomados:
   * Acuerdo 2022-02-01: Revisión final del código, resolución de conflictos y fallos.
   * Acuerdo 2022-02-02: Grandes avances en los documentos del proyecto. 
+  * Acuerdo 2022-02-03: Despliegue final en Heroku.
   
