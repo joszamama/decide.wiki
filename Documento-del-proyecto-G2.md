@@ -32,7 +32,7 @@ Piqueras Rodríguez, Aureliano  |  10
 | Escalante Castro, Álvaro  | Content Cell  | 11  | 206  | 6  | 6  | Implementación del método Hamilton para el recuento de votos.  |
 | Ferreira Jiménez, Paula  | 14  | 11  | 476  | 10  | 6  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 16  | 28| 849 | 20  | 7  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
-| Llamas Sainz-Pardo, Beatriz María  | 14.4  | 3  | 196  | 6  | 6  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
+| Llamas Sainz-Pardo, Beatriz María  | 14.4  | 5  | 206  | 6  | 6  | Implementación del método D’Hont para el recuento de votos. Creación de varios tests.  |
 | Piqueras Rodríguez, Aureliano  | 12.5  | 18  | 254  | 7  | 10  | Implementación del método Bipartitanship para el recuento de votos.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
@@ -56,7 +56,7 @@ Los cambios añadidos por cada equipo son los siguientes:
     DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos en el módulo de post procesado y se muestra el número de escaños asignados en el módulo de visualización.
     DECIDE-PART-MULHACÉN-3: añadimos 3 diferentes funcionalidades en el módulo de Votación acompañadas de sus interfaces del módulo de Cabina de Votación.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo 
 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
