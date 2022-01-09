@@ -8,13 +8,14 @@
 
 ## Miembros del equipo
 
+
 Miembro  | Implicación [1-10]
 ------------- | -------------
-De las Heras Cózar, Adrian  | 10
-Domínguez Quinta, José Antonio  | 10
-Mateos Alex, Pablo  | 10
-Rodríguez Camacho, Daniel  | 10
-Zamudio Amaya, José Antonio  | 10
+Brenes Lozano, Francisco José  | 10
+Luna Atienza, Ismael  | 10
+Paz Rivera, Roberto  | 10
+Rodríguez Terrón, Gonzalo  | 10
+Sánchez González, Rodrigo  | 10
 
  
 
