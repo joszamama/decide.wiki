@@ -83,21 +83,21 @@ Para trabajar entre nuestro subgrupo hemos usado la misma tecnologia que la expl
 A través de esta herramienta hemos hecho varias reuniones de seguimiento y de puesta en marcha.
 En la puesta en marcha decidimos documentarnos sobre que métodos de conteo de votaciones podíamos añadir y/o crear algún nuevo método de votación.
 
-Se decidió usar los siguientes métodos.
+Se decidió usar los siguientes métodos:
 
-Metodo de la ley D`Hont: La ley d'Hondt es una compleja fórmula matemática que reparte los escaños dentro de una circunscripción de manera proporcional. Para formar parte de ese reparto, y según la ley electoral española (la Loreg), las candidaturas deben haber obtenido al menos un tres por ciento del voto total en dicha demarcación.
+ * **Método de la ley D`Hont**: La ley d'Hondt es una compleja fórmula matemática que reparte los escaños dentro de una circunscripción de manera proporcional. Para formar parte de ese reparto, y según la ley electoral española (la Loreg), las candidaturas deben haber obtenido al menos un tres por ciento del voto total en dicha demarcación.
 Si no lo alcanzan, son excluidas.
 Una vez finalizada la votación y realizado el recuento, comienza el reparto de escaños siguiendo el sistema d'Hondt. Las candidaturas se ordenan de mayor a menor según el número de votos y excluyendo a aquellas que no han conseguido superar la barrera del tres por ciento. Después, ese número total de votos de cada candidatura se divide por 2, por 3, por 4 y así sucesivamente, tantas veces como escaños haya. Los cocientes más altos serán aquellos a los que se les asigne un escaño.
 
-Metodo de Sainte Lague: Usado en países como Alemania, Noruega, Suecia o Dinamarca, el método Sainte-Laguë o método Webster asigna escaños de manera similar a la Ley D'Hondt, es decir, divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción, pero en este caso sólo utiliza como divisores los número impares (1, 3, 5...). De esta manera, la preponderancia de los partidos con más votos a medida que consiguen escaños no es tan drástica como en el caso de la Ley D'Hondt. Así habría sido el reparto de escaños en las pasadas elecciones generales siguiendo el método de los divisores impares.
+ * **Método de Sainte Lague**: Usado en países como Alemania, Noruega, Suecia o Dinamarca, el método Sainte-Laguë o método Webster asigna escaños de manera similar a la Ley D'Hondt, es decir, divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción, pero en este caso sólo utiliza como divisores los número impares (1, 3, 5...). De esta manera, la preponderancia de los partidos con más votos a medida que consiguen escaños no es tan drástica como en el caso de la Ley D'Hondt. Así habría sido el reparto de escaños en las pasadas elecciones generales siguiendo el método de los divisores impares.
 
 
-Metodo de Imperialli: Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
+ * **Método de Imperialli**: Esta es la clave para calcular la distribución de escaños entre los distintos escaños. Para ello, primero es necesario determinar la cifra electoral de cada lista. Esta cifra se obtiene sumando todos los votos válidos para una lista determinada
 La oficina electoral luego divide sucesivamente por 2, 3, 4, etc., la figura electoral de cada una de las listas y ordena los cocientes por orden de importancia hasta un número total de cocientes igual al de los miembros.
 
 La distribución entre las listas se efectúa asignando a cada lista tantos escaños como su cifra electoral haya proporcionado cocientes iguales o superiores al último cociente útil. Este último cociente, que da derecho a un escaño, se denomina divisor electoral.
 
-Metodo de Huntington Hill: El método de reparto de Huntington-Hill asigna escaños al encontrar un divisor D modificado tal que el cociente de prioridad de cada distrito (su población dividida por D ), utilizando la media geométrica de la cuota inferior y superior para el divisor, arroje el número correcto de escaños que minimiza las diferencias porcentuales en el tamaño de los distritos electorales. 
+ * **Método de Huntington Hill**: El método de reparto de Huntington-Hill asigna escaños al encontrar un divisor D modificado tal que el cociente de prioridad de cada distrito (su población dividida por D ), utilizando la media geométrica de la cuota inferior y superior para el divisor, arroje el número correcto de escaños que minimiza las diferencias porcentuales en el tamaño de los distritos electorales. 
 Cuando se visualiza como un sistema electoral proporcional , es efectivamente un método de promedios más altos de representación proporcional de listas de partidos en el que los divisores están dados por { D = { sqrt {n (n + 1)}}} , siendo n el número de escaños que se asigna actualmente a un estado o partido en el proceso de reparto (la cuota inferior) y n  + 1 es el número de escaños que tendría el estado o partido si se le asignara a la lista del partido (la cuota superior ). Aunque ninguna legislatura utiliza este método de distribución para asignar escaños a los partidos después de una elección, se consideró para las elecciones de la Cámara de los Lores en virtud del desafortunado proyecto de ley de reforma de la Cámara de los Lores .
 Metodo de Hamilton: El Método de Hamilton o Método de Vinton es un método que se emplea para repartir los escaños de un Parlamento o Asamblea. Se trata de un método no proporcional, ya que dependiendo de la provincia se necesitará un número diferente de votos para obtener un escaño.
 En España, para el Congreso de los Diputados es necesario repartir proporcionalmente 248 escaños entre las provincias del país, según su población (véase Asignación de escaños).
@@ -108,7 +108,7 @@ Para repartir 248 escaños, a Madrid le corresponderían 0,1297×248 = 32.17 esc
 
 Una vez realizada esta primera asignación, repartiríamos los escaños restantes empezando por aquellas provincias en las que la parte decimal de la división sea mayor, hasta alcanzar los 248 escaños totales.
 
-Método Bipartitanship: El bipartidismo, tal como su nombre indica es un sistema de partidos que favorece la aparición de dos grupos parlamentarios (gobierno y oposición) y excluye a las opciones minoritarias o menos votadas, realizando el reparto de escaños entre estas dos opciones y dejando al resto fuera del reparto. Existen dos tipos de bipartidismo: 
+ * **Método Bipartitanship**: El bipartidismo, tal como su nombre indica es un sistema de partidos que favorece la aparición de dos grupos parlamentarios (gobierno y oposición) y excluye a las opciones minoritarias o menos votadas, realizando el reparto de escaños entre estas dos opciones y dejando al resto fuera del reparto. Existen dos tipos de bipartidismo: 
 - Perfecto: se obtiene representación de dos grupos políticos y excluye a terceros mediante la asignación de votos. Ejemplo: Estados Unidos
 - Imperfecto: dos grupos políticos van alternando su posición como gobierno y oposición cada cierto tiempo, pero terceros partidos pueden tener relevancia, aunque no lleguen a tener poder. Ejemplo: España (1989-2015). 
 
@@ -118,6 +118,7 @@ Una vez obtenidos el número de votos de cada una de estas opciones y la proporc
 De esta manera nos aseguramos que todos los votos estén asignados, que la primera opción tenga mayoría sobre la segunda y que el resto de opciones no obtengan ningún escaño.
 
 Estos métodos se crean dentro de postprocesado y se elevan a la vista de votings añadiendo los nuevos tipos al modelo para que aparezcan los nuevos métodos de conteo.
+
 
 Para la parte de visualización, el trabajo ha sido más rápido, dentro de visualizer queríamos que apareciesen el numero de votos que se han hecho, como ha sido el reparto de escaños(esto es ha añadido como un atributo más al modelo de votings) y que método se ha utilizado.
 Solo hemos tenido que añadir en el modelo de visualización los atributos que previamente añadimos a votings por lo tanto mostrarlo en su visualización ha sido fácil.
