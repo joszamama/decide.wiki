@@ -109,8 +109,8 @@ Para repartir 248 escaños, a Madrid le corresponderían 0,1297×248 = 32.17 esc
 Una vez realizada esta primera asignación, repartiríamos los escaños restantes empezando por aquellas provincias en las que la parte decimal de la división sea mayor, hasta alcanzar los 248 escaños totales.
 
  * **Método Bipartitanship**: El bipartidismo, tal como su nombre indica es un sistema de partidos que favorece la aparición de dos grupos parlamentarios (gobierno y oposición) y excluye a las opciones minoritarias o menos votadas, realizando el reparto de escaños entre estas dos opciones y dejando al resto fuera del reparto. Existen dos tipos de bipartidismo: 
-- Perfecto: se obtiene representación de dos grupos políticos y excluye a terceros mediante la asignación de votos. Ejemplo: Estados Unidos
-- Imperfecto: dos grupos políticos van alternando su posición como gobierno y oposición cada cierto tiempo, pero terceros partidos pueden tener relevancia, aunque no lleguen a tener poder. Ejemplo: España (1989-2015). 
+  * Perfecto: se obtiene representación de dos grupos políticos y excluye a terceros mediante la asignación de votos. Ejemplo: Estados Unidos
+  * Imperfecto: dos grupos políticos van alternando su posición como gobierno y oposición cada cierto tiempo, pero terceros partidos pueden tener relevancia, aunque no lleguen a tener poder. Ejemplo: España (1989-2015). 
 
 El modelo de bipartidismo imperfecto es un ejemplo típico de la aplicación de la ley d'Hondt de recuento de votos, por lo que en este método simularemos el bipartidismo perfecto.
 Para ello, en primer lugar se ordenan los votos obtenidos por cada opción de mayor a menor, para posteriormente obtener la proporción de peso de cada voto dividiendo el número de escaños a repartir entre la suma de votos de las dos primeras opciones de la lista (opciones mayoritarias). 
@@ -118,6 +118,7 @@ Una vez obtenidos el número de votos de cada una de estas opciones y la proporc
 De esta manera nos aseguramos que todos los votos estén asignados, que la primera opción tenga mayoría sobre la segunda y que el resto de opciones no obtengan ningún escaño.
 
 Estos métodos se crean dentro de postprocesado y se elevan a la vista de votings añadiendo los nuevos tipos al modelo para que aparezcan los nuevos métodos de conteo.
+
 
 
 Para la parte de visualización, el trabajo ha sido más rápido, dentro de visualizer queríamos que apareciesen el numero de votos que se han hecho, como ha sido el reparto de escaños(esto es ha añadido como un atributo más al modelo de votings) y que método se ha utilizado.
