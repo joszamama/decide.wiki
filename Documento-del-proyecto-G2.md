@@ -43,9 +43,9 @@ Nos hemos integrado 3 equipos a la hora de realizar el proyecto y cada uno ha tr
 
 Los cambios añadidos por cada equipo son los siguientes:
 
-    DECIDE-PART-MULHACÉN-1: breve descripción de la integración
+    DECIDE-PART-MULHACÉN-1: añaden funcionalidad en el módulo de autenticación y realizan traducción de la aplicación.
     DECIDE-PART-MULHACÉN-2: añadidos nuevos métodos para el recuento de votos y mostrar el número de escaños asignados. Los cambios han afectado principalmente a los módulo de post procesado y visualización, aunque se han tenido que añadir algunas modificaciones en voting para que todo funcionara correctamente.
-    DECIDE-PART-MULHACÉN-3: breve descripción de la integración
+    DECIDE-PART-MULHACÉN-3: añadimos 3 diferentes funcionalidades en el módulo de Votación acompañadas de sus interfaces del módulo de Cabina de Votación.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 
