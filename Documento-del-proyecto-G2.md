@@ -32,17 +32,17 @@ Piqueras Rodríguez, Aureliano  |  10
 | Escalante Castro, Álvaro  | Content Cell  | 11  | 206  | 6  | Content Cell  | Implementación del método Hamilton para el recuento de votos.  |
 | Ferreira Jiménez, Paula  | 14  | 11  | 476  | 10  | 6  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 16  | 28| 849 | 20  | 7  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
-| Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 6  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
-| Piqueras Rodríguez, Aureliano  | Content Cell  | 13  | 228  | Content Cell  | Content Cell  | Implementación del método Bipartitanship para el recuento de votos.  |
+| Llamas Sainz-Pardo, Beatriz María  | 14.4  | 3  | 196  | 6  | 6  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
+| Piqueras Rodríguez, Aureliano  | 12.5  | 18  | 254  | 7  | 10  | Implementación del método Bipartitanship para el recuento de votos.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Enlaces a evidencias
  * Daniel Carrasco Merino: 
  * Álvaro Escalante Castro: 
- * Paula Ferreira Jiménez: 
+ * Paula Ferreira Jiménez: https://clockify.me/shared/61db0199c37dac6fb4548501
  * Román Flores Rodríguez: 
- * Beatriz María Llamas Sainz-Pardo: 
- * Aureliano Piqueras Rodríguez: 
+ * Beatriz María Llamas Sainz-Pardo: https://clockify.me/shared/61db019a560323066494cc96
+ * Aureliano Piqueras Rodríguez: https://clockify.me/shared/61db018c560323066494cc95
 
 Común: https://github.com/romflorod/decide/graphs/contributors
 
