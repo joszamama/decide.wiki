@@ -28,12 +28,12 @@ Piqueras Rodríguez, Aureliano  |  10
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Carrasco Merino, Daniel  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Sainte Lague para el recuento de votos. |
-| Escalante Castro, Álvaro  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Hamilton para el recuento de votos.  |
+| Carrasco Merino, Daniel  | Content Cell  | 12  | 340  | Content Cell  | Content Cell  | Implementación del método Sainte Lague para el recuento de votos. |
+| Escalante Castro, Álvaro  | Content Cell  | 11  | 206  | Content Cell  | Content Cell  | Implementación del método Hamilton para el recuento de votos.  |
 | Ferreira Jiménez, Paula  | Content Cell  | 11  | 476  | 10  | 3  | Implementación del método Imperiali para el recuento de votos y un test para comprobrar su funcionamiento. Añadidos tests negativos al resto de incrementos que comprueban que al introducir datos inválidos los métodos devuelven como resultado 0.  |
 | Flores Rodríguez, Román   | 8  | 16  | 316  | 20  | 1  | Implementación del método Huntington-Hill para el recuento de votos y sus correspondientes tests. Implementación del atributo de escaños (seats) en las votaciones para repartir estos escaños. Implementación de test extra a los métodos de votación.|
 | Llamas Sainz-Pardo, Beatriz María  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
-| Piqueras Rodríguez, Aureliano  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Implementación del método Bipartitanship para el recuento de votos.  |
+| Piqueras Rodríguez, Aureliano  | Content Cell  | 13  | 228  | Content Cell  | Content Cell  | Implementación del método Bipartitanship para el recuento de votos.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Enlaces a evidencias
@@ -44,6 +44,7 @@ Piqueras Rodríguez, Aureliano  |  10
  * Beatriz María Llamas Sainz-Pardo: 
  * Aureliano Piqueras Rodríguez: 
 
+Común: https://github.com/romflorod/decide/graphs/contributors
 
 ## Integración con otros equipos
 
