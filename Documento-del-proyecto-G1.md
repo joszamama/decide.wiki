@@ -11,7 +11,7 @@
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
     Decide-part-mulhacen-2: breve descripción de la integración
-    Decide-part-mulhacen-3: breve descripción de la integración
+    Decide-part-mulhacen-3: Se ha integrado con cabina teniendo acceso un usuario a esta desde su perfil, accediendo a sus votaciones asociadas.
 
 ### Resumen ejecutivo
 
