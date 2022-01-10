@@ -39,12 +39,14 @@ Cabina de votación
 - Interfaz de Varias preguntas en la misma votación
 - Interfaz de Votación por preferencia, definir una ordenación
 
-A continuación, vamos a explicar cómo hemos conseguido realizar estos incrementos:
+A continuación, vamos a explicar cómo hemos conseguido realizar estos incrementos.
 
 Incremento de Votación Sí/No
+
 Para realizar este incremento hemos implementado cambios en el modelo de voting(models.py). Hemos creado un atributo “sino” a la clase “Question”, este atributo será un boolean, que en principio estará establecido como “false”. Si este atributó es “false”, no afectará en nada. Sin embargo, si este atributo está en “true” porque lo hayamos marcado en la votación, no se podrá rellenar las opciones manualmente, sino que al darle a guardar pregunta se establecerán de forma automática las opciones “si” y “no”.
 
 Incremento de varias preguntas en la misma votación
+
 La forma de proceder con este incremento se puede resumir en dos pasos realizados, para el primero, en booth.html, hemos tenido que crear un bucle “for” que recorra todas las preguntas que haya en una votación, y como segundo paso hemos tenido que cambiar una relación que estaba establecida para que solo se pudiera crear una pregunta, ésta la hemos modificado para que se puedan crear varias, y así nos permita realizar este incremento.
 
 Incremento de Votación por preferencia, definir una ordenación
