@@ -28,10 +28,12 @@ Mediante este proceso hemos ido realizando tests constantemente para comprobar e
 El subsistema mejorado por nuestro equipo de trabajo es el módulo de votación y el módulo de cabina de votación (módulos voting y booth). En estos módulos se permite crear una pregunta, con diferentes opciones de respuesta, se permite crear una votación asignándole una pregunta creada y se permite votar si el usuario está asociado con el censo a una votación. Nosotros realizaremos 6 incrementos en total, realizaremos 3 nuevos tipos de votación con su correspondiente interfaz.
 Este subsistema contiene numerosos componentes, pero nuestro desarrollo se ha enfocado en dos de estos, se ha enfocado en el models.py de voting y en booth.html de booth. 
 Cambios realizados en nuestro proyecto:
+
 Votaciones
 - Definición/Administración Votación Sí/No 
 - Definición/Administración Varias preguntas en la misma votación 
 - Definición/Administración Votación por preferencia, definir una ordenación
+
 Cabina de votación
 - Interfaz de Votación Sí/No
 - Interfaz de Varias preguntas en la misma votación
