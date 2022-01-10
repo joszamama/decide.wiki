@@ -58,8 +58,6 @@ Los cambios añadidos por cada equipo son los siguientes:
 
 ## Resumen ejecutivo 
 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
-
 Para la realización del proyecto nos hemos integrado con otros dos equipos, de forma que pudiéramos abarcar prácticamente todos los módulos de Decide sin muchos problemas. Tras entender bien y controlar el uso del sistema que se nos ofrece para mejorar, decidimos que trabajaríamos distintos módulos por equipo. 
 A pesar de esto, hemos tenido que llevar a cabo una buena y constante integración entre todos los equipos del proyecto, ya que para que todo lo implementado en nuestros equipos funcionara correctamente, ha sido necesario tocar otros módulos, teniendo cuidado de no pisar el trabajo hecho por los miembros de otros equipos.
 
@@ -130,9 +128,7 @@ Estos métodos se crean dentro de postprocesado y se elevan a la vista de voting
 Para la parte de visualización, el trabajo ha sido más rápido, dentro de visualizer queríamos que apareciesen el numero de votos que se han hecho, como ha sido el reparto de escaños(esto es ha añadido como un atributo más al modelo de votings) y que método se ha utilizado.
 Solo hemos tenido que añadir en el modelo de visualización los atributos que previamente añadimos a votings por lo tanto mostrarlo en su visualización ha sido fácil.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+### Visión global del proceso de desarrollo
 
 Para la organización de la integración, elegimos a un coordinador. Su trabajo es hablar con el resto de grupos de la integración, y luego transmitir al equipo lo que se haya hablado con ellos. Así reducimos la cantidad de conflictos que puedan surgir y tenemos un medio de comunicación muy claro.
 
@@ -177,27 +173,35 @@ Vamos a explicar como es el proceso de plantear un cambio y realizarlo en nuestr
 10-Una vez realizados los tests y dando los resultados esperados podremos dar por realizado finalmente el trabajo
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 
 Como se mencionó previamente el sistema decide está basado en python, concretamente la versión 3.8 y bajo la versión 3.7.7 del framework django. 
 Para trabajar en este proyecto se ha usado el IDE Visual Studio Code, que con las extensiones GitHub Code y GitHub Pull Request and Issues, permite realizar los comandos git desde la terminal proporcionada por el IDE.
 Para instalar el sistema decide lo primero sería abrir un terminal para instalar python en nuestros ordenadores. Una vez instalado, se creará un entorno virtual con el comando “python -m venv ve-example”. Este entorno será muy útil a la hoar de desplegar Decide de manera local. 
+
 Para entrar en el entorno virtual ejecutaremos el comando source ve-example/bin/activate. Una vez dentro de nuestro entorno virtual creamos una carpeta con el nombre por ejemplo proyecto-decide. Entramos en dicha carpeta y clonamos el repositorio en el que vamos a trabajar. 
+
 Una vez que hemos clonado el repositorio entramos en él y escribimos el comando “pip install -r requirements.txt”. Esto instalará las dependencias del proyecto sólo en el entorno virtual en el que nos encontramos. Cuando las dependencias están instaladas debemos de crear la base de datos y el usuario. Con el comando “sudo su - postgres” accederemos a postgres y con ”psql -c "create user decide with password 'decide' ” "psql -c "create database decide owner decide"” crearemos el super usuario y la base de datos respectivamente.
 Otro cambio que debemos hacer es en el fichero local_settings.py dónde debemos cambiar la base url por http://localhost:8000.
 Una vez realizados todos estos cambios podremos desplegar el sistema ejecutando los comandos “./manage.py migrate” ,“./manage.py createsuperuser”; tras este habrá que definir un usuario y contraseña para el administrador del sistema y por último “./manage.py runserver” para ejecutar el sistema por completo.
+
 Para la ejecución en Windows lo primero que habría que hacer es actualizar wsl a wsl2 para después instalar los paquetes de Linux web, Django y activar el hyper-v de Windows.
+
 Una vez estén todos los prerrequisitos instalados solo tenemos que destruir el pg_cluster 12 a través de la orden “sudo pg_cluster12 -r”. A partir de ahí tenemos una instalación en Windows con las mismas funcionalidades de Ubuntu, con la diferencia de que para hacer pruebas de carga tenemos que instalar un hipervisor linkearlo al puerto que queramos y se realizarán en una segunda pantalla encapsulada.
 Para desplegar el sistema en heroku, lo primero es instalar Heroku CLI e iniciar sesión en heroku con nuestra cuenta. 
 Crearemos una app mediante el comando “heroku create "decide-app"” y entramos en el repositorio clonado para conectar la app a decide con “heroku git:remote -a "decide-app"”.
+
 Después en la carpeta decide creamos un archivo Procfile con la siguiente líneas “release: sh -c 'cd decide && python manage.py migrate'” y “web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'”. También editaremos el fichero settings.py y añadiremos “import django_heroku” y “django_heroku.settings(locals())”. Además en ese mismo fichero cambiaremos la base url por la de la app de heroku y añadiremos un apartado APIS. En el archivo requirements.txt debemos añadir las dependencias django-heroku y gunicorn. Por último crearemos un fichero llamado runtime.txt al que le añadiremos la versión de python 3.7 para que Decide use esa versión en el despliegue en heroku.
 Para ejecutarlo finalmente escribiremos el comando “heroku run  -a decide-app "sh -c 'cd decide && python manage.py createsuperuser'"”. Con el último comando crearemos el super usuario administrador y ya sólo quedaría acceder a través de la url generada por heroku. 
 Sin embargo no podremos realizar votaciones pues el plan gratuito no soporta esta acción.
 Por último para el despliegue en docker habría que instalar Docker mediante el y después configurar los archivos de la carpeta docker para los datos de nuestro proyecto.
+
 El primer fichero que debemos modificar es docker-compose.yml al que le modificaremos la línea 7 en la que actualizaremos la imagen a image: postgres:10.15-alpine y debajo de networks añadiremos enviroment al mismo nivel que este último y en la siguiente línea, con una indentación escribiremos - POSTGRES_PASSWORD=postgres.
+
 El siguiente fichero es el Dockerfile que cambiaremos la url del repositorio por la de nuestro proyecto.
 Después en el docker-settings.py en DABASES añadimos el parámetro PASSWORD con las contraseña escrita en el docker-compose.yml
 Por último volvemos al fichero requirements.txt y especificando que la versión de psycopg2 binaria cambiando la dependencia de esta manera: psycopg2-binary==2.7.4.
+
 Por último solo haría falta ejecutar el comando docker-compose up -d estando dentro de la carpeta docker del documento.
 Esto sería todo lo necesario para instalar nuestro sistema Decide con 3 posibles métodos de despliegue.
 
