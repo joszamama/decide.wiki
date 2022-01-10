@@ -212,4 +212,6 @@ A continuación se realiza una fusión (mergeo) de esta rama a la rama master, l
 Durante la realización hemos aprendido entre cosas a hacer uso de varias aplicaciones bastante útiles y que en un futuro podría servirnos,entre ellas se encuentran Heroku, para el desarrollo, creación y ejecución de aplicaciones completamente en la nube. Codacy para automatizar las revisiones de código y supervisar la calidad del mismo.GitHub Actions para integración continua que comprueba el funcionamiento de nuestra aplicación desarrollada mediante la simulación en el entorno.
 También hemos reforzado conocimientos ya antes adquiridos como el uso de GitHub para el almacenamiento y administración de nuestro código así como el trabajo en un equipo y entre equipos que nunca antes habíamos practicado.También hemos mejorado en la creación de la documentación del proyecto como puede ser las gestiones de incidencias.  
 
+Para concluir comentar que esta asignatura será muy útil para un futuro cuando tengamos que trabajar con grupos más grandes y entre otros grupos mejorando la comunicación y el trabajo entre todos.Las herramientas utilizadas serán muy útiles para un futuro en que tengamos que hacer dessarrollo de alguna aplicación.
+
 
