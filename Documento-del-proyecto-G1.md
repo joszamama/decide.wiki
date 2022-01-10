@@ -7,7 +7,7 @@
 | Daniel Rodríguez Camacho  | 45| 11| +410 -190| 3  | 4  | Actualizar credenciales usuario. Test de la actualización de las credenciales de usuario. Acceso a votar desde la vista de profile, apareciendo todas las votaciones del usuario  |
 | Pablo Mateos Alex | 48 | 9 | +683 -424 | 6 | 4 | Login mediante Redes Sociales, Twitter, Facebook y Twitch. Vista principal de autenticacion. Test Login mediante Selenium. Test Login Redes Sociales, Facebook, Twitter y Twitch |
 | Adrián de las Heras Cózar | 41 | 8 | +418 -222 | 3 | 5 | Login mediante Google OAuth. CSS de la vista de login, de registro, de update y de profile. Test de login usando Google OAuth con un caso positivo y dos casos negativos.|
-| TOTAL | 219 | 96| +4474 -1552| 21| 31| Implementamos funcionalidades en el módulo Account y las testeamos |
+| TOTAL | 219 | 96| +4474 -1552| 21| 31 (26)| Autenticación que permite el acceso a cabina y a un perfil del usuario. Incremento completamente testeado y deplegado |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
