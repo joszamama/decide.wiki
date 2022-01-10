@@ -200,7 +200,43 @@ Para desplegar el proyecto en Heroku y Docker se han realizado la guía íntegra
 
 ### Ejercicio de propuesta de cambio
 
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+Implementaremos una nueva autenticacion mediante redes sociales, en este caso GitHub.
+
+Primero crearemos la issue asociada a dicha nueva tarea, en la que describiremos en su titulo
+brevemente en que consiste para posteriormente en el cuerpo de la tarea describir mas en profundidad
+que debe implementar este nuevo cambio, asi como le asignaremos una etiqueta de "enhacemente" y la correspondiente
+a la prioridad de la misma. Una vez creada y asignada a la(s) persona(s) responsables
+de la misma procederemos a crear una nueva rama desde G1-develop, la cual tendrá el nombre de 
+G1-feature/LoginGitHub. Una vez comencemos a realizar la implementación pasaremos la tarea en el tablero
+de "To do" a "In progress", entonces, en local, haremos un git pull para actualizar nuestro árbol de ramas para 
+posteriormente mediante un git checkout G1-feature/LoginGitHub acceder a la misma. 
+
+Ya situados en nuestra rama de trabajo realizaremos los cambios pertinentes en los archivos necesarios 
+para implementar este nuevo login, para realizar los distintos commits que sean pertinentes, cada vez que 
+se realice uno de ellos, realizaremos un "git add ." para añadir a la fase de stage todos los cambios realizados
+hasta el momento, seguido de un git commit el cual rellenaremos en la primera linea con 
+el titulo compuesto por feat(LoginGitHub): <Breve descripcion de que añade el commit>, un espacio en blanco
+y continuaremos enumerando aquellos cambios o implementaciones que se realicen asi como donde se han hecho,
+tras esto al salir del editor de texto se realizará el commit en cuestion y haremos un git push para subir los
+cambios al repositorio remoto. Repetiremos este proceso tantas veces como commits realicemos durante la implementación.
+Cuando demos por completada la implementación pasaremos la tarea en el tablero a "In review", y procederemos a 
+realizar una pull request a nuestra rama G1-develop desde la interfaz web de GitHub.
+Cuando esta pull request sea aceptada moveremos la tarea a "Done" y cerraremos la misma.
+
+A continuacion crearemos una nueva tarea asociada a los test de la misma siguiendo el mismo procedimiento que al principio 
+pero asignadole una etiqueta de "test" y la prioridad de esta. Crearemos una nueva rama desde 
+G1-develop con nombre G1-feature/TestLoginGitHub, realizaremos los mismos pasos que anteriormente para cambiar a esta rama
+en local, crearemos las pruebas pertinentes y se realizaran los commits que sean necesarios siguiendo el mismo
+procedimiento. Una vez finalizados moveremos nuestra tarea de test a "In review" y crearemos la pull request desde esta rama 
+a la rama G1-develop. Una vez esta sea aceptada se moverá la tarea a "Done" y se cerrará.
+
+Cuando tengamos nuestras tareas finalizadas y correctamente implementadas, solicitaremos la pull request a nuestra rama principal
+G1, donde se comprobarán todos los test desde nuestro sistema de CI, si estos pasan correctamente se desplegará el contenido de dicha
+rama en remoto. Una vez todo se encuentre bien implementado junto a los incrementos de los compañeros, en dicha rama, se realizará una pull 
+request de esta a la rama "develop", desde donde se implementará correctamente junto con las ramas de los demas grupos.
+Una vez todas las ramas esten correctamente implementadas, procederemos a realizar una pull request final a master, desde donde 
+tras realizarse los test, se desplegará en heroku.
+
 
 ### Conclusiones y trabajo futuro
 
