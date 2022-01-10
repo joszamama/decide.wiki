@@ -39,7 +39,7 @@ Cabina de votación
 - Interfaz de Varias preguntas en la misma votación
 - Interfaz de Votación por preferencia, definir una ordenación
 
-A continuación, vamos a explicar cómo hemos conseguido realizar estos incrementos.
+A continuación, vamos a explicar cómo hemos conseguido realizar estos incrementos:
 
 Incremento de Votación Sí/No
 Para realizar este incremento hemos implementado cambios en el modelo de voting(models.py). Hemos creado un atributo “sino” a la clase “Question”, este atributo será un boolean, que en principio estará establecido como “false”. Si este atributó es “false”, no afectará en nada. Sin embargo, si este atributo está en “true” porque lo hayamos marcado en la votación, no se podrá rellenar las opciones manualmente, sino que al darle a guardar pregunta se establecerán de forma automática las opciones “si” y “no”.
