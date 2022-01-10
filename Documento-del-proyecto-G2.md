@@ -186,4 +186,7 @@ se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 ### Conclusiones y trabajo futuro
 
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Durante la realización hemos aprendido entre cosas a hacer uso de varias aplicaciones bastante útiles y que en un futuro podría servirnos,entre ellas se encuentran Heroku, para el desarrollo, creación y ejecución de aplicaciones completamente en la nube. Codacy para automatizar las revisiones de código y supervisar la calidad del mismo.GitHub Actions para integración continua que comprueba el funcionamiento de nuestra aplicación desarrollada mediante la simulación en el entorno.
+También hemos reforzado conocimientos ya antes adquiridos como el uso de GitHub para el almacenamiento y administración de nuestro código así como el trabajo en un equipo y entre equipos que nunca antes habíamos practicado.También hemos mejorado en la creación de la documentación del proyecto como puede ser las gestiones de incidencias.  
+
+
