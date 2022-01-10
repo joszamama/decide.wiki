@@ -5,6 +5,7 @@
 | José Antonio Zamudio Amaya  | 32 | 49 | +1800  | 0  | 9  | Entorno CICD opensource  |
 | José Antonio Domínguez Quinta  | 53 | 19 | +1163 -716  | 9  | 9 implementadas, 14 creadas  | Login con correo electrónico. Registro de usuarios. Primera versión de acceso a votos desde el perfil del usuario, mostrando la primera votación asociada, accediendo con ella a cabina. Despliegue de decide con docker.  |
 | Daniel Rodríguez Camacho  | 45| 11| +410 -190| 3  | 4  | Actualizar credenciales usuario. Test de la actualización de las credenciales de usuario. Acceso a votar desde la vista de profile, apareciendo todas las votaciones del usuario  |
+| Pablo Mateos Alex | 48 | 9 | +683 -424 | 6 | 4 | Login mediante Redes Sociales, Twitter, Facebook y Twitch. Vista principal de autenticacion. Test Login mediante Selenium. Test Login Redes Sociales, Facebook, Twitter y Twitch |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
