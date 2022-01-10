@@ -20,7 +20,36 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+Para gestionar la organización del trabajo, nos dividimos cada uno para realizar un incremento funcional. En este caso, no ha habido la necesidad de tener un Project Manager ya que hemos sabido repartirnos la tarea bien entre todos. 
+Para la integración continua hemos utilizado Jenkins, que es un servidor open source para CI. Se han creado 4 proyectos correspondientes a las ramas G1,G2,G3 y Master. Con la ayuda de un webhook se detecta automáticamente cuando se hace push y pull request y automáticamente se construye la rama correspondiente. Por ejemplo, si se hace un commit en G1 se construye en G1, si se hace una pull request de G1 a master se construye en master.
+El script que se ha usado es el siguiente:
+-	En G1 se testea account y se despliega el proyecto en remoto
+-	En G2 se testea Visualizer y PostProc
+-	En G3 se testea Booth
+-	En master se pasa todo los test correspondientes y se monta el proyecto en Heroku
+       
+Para el análisis de código intentamos enlazar Codacy con Jenkins, pero nos fue imposible poder arreglar los fallos que teníamos, y sumado a que teníamos que realizar otras tareas, decidimos no incluir análisis de código en nuestro proyecto.
+
+Para hacer un seguimiento del trabajo de cada uno, hemos utilizado Clockify, que es una herramienta que permite ver las horas que ha trabajado cada integrante del grupo. 
+
+Para comunicarnos entre nosotros hemos utilizado principalmente Discord, que es un servicio de mensajería instantánea de chat de voz donde realizábamos reuniones periódicas para ver el estado del proyecto y comprobar las cosas que quedaban por realizar.  También utilizábamos esta herramienta para enseñar la pantalla e intentar arreglar cualquier fallo que tuviéramos.
+
+Además, hemos usado la aplicación WhatsApp para acordar las fechas de las reuniones y para alertar sobre el fallo de alguno de los incrementos realizados.
+
+Para realizar la documentación, hemos utilizado la herramienta Google Drive, que nos permite trabajar de manera síncrona, pudiendo trabajar varias personas a la vez en el mismo documento, y viendo los cambios que realiza cada uno de los miembros al instante. 
+
+Para la gestión del código hemos utilizado un repositorio Github donde se almacenaba todo el código del proyecto y veíamos la evolución de cada una de las funcionalidades del proyecto mediante la realización de commits. En dicho repositorio hemos seguido la una estrategia de ramas en la cuál desde master salió una rama develop, la cuál a su vez se dividió en tres ramas, una por cada grupo. De cada una de estas ramas salía una rama develop a la que porseguían ramas de feature y test. Para cada funcionalidad se creó una rama. También se estableció una plantilla de commit:
+feat(): Titulo descriptivo
+Descripción
+
+A continuación mostraremos un ejemplo de proceso llevado a cabo para realizar cada uno de los incrementos funcionales de un Milestone:
+
+1.	Primero se crea la incidencia en GitHub, se le asignan las etiquetas correspondientes, se crea la rama correspodiente a la tarea y se le asigna a uno o a varios miembros del grupo, que serán los encargados de resolverlo. Se coloca en la columna To Do
+2.	Una vez se empieza a trabajar en la tarea, se pasa a la columna In Progress, donde permanecerá mientras no se acabe la tarea. Cuando se concluya, se pasa a la columna In Review, donde permanecerá hasta que un miembro la revise.
+3.	Se comunica al resto del grupo que la tarea está finalizada, procediendo algún miembro del grupo a la revisión de la misma. Una vez que se comprueba que funciona bien, se pasa la tarea a la columna Done, y se mergea dicha rama a la rama G1-Develop
+4.	Cuando están todos los cambios mergeados en la rama G1-develop, se comprueba que funciona bien y se mergea primero a la rama develop(que es compartida con el resto de grupos del proyecto), y posteriormente se pasa a la rama master. 
+5.	Con esto, todos los cambios a implementar en el Milestone quedarían visibles en la rama Master.
+
 
 ### Entorno de desarrollo
 
