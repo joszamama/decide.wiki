@@ -203,6 +203,7 @@ Después en el docker-settings.py en DABASES añadimos el parámetro PASSWORD co
 Por último volvemos al fichero requirements.txt y especificando que la versión de psycopg2 binaria cambiando la dependencia de esta manera: psycopg2-binary==2.7.4.
 
 Por último solo haría falta ejecutar el comando docker-compose up -d estando dentro de la carpeta docker del documento.
+
 Esto sería todo lo necesario para instalar nuestro sistema Decide con 3 posibles métodos de despliegue.
 
 
