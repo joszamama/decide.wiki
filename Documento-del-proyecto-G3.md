@@ -50,9 +50,11 @@ Incremento de varias preguntas en la misma votación
 La forma de proceder con este incremento se puede resumir en dos pasos realizados, para el primero, en booth.html, hemos tenido que crear un bucle “for” que recorra todas las preguntas que haya en una votación, y como segundo paso hemos tenido que cambiar una relación que estaba establecida para que solo se pudiera crear una pregunta, ésta la hemos modificado para que se puedan crear varias, y así nos permita realizar este incremento.
 
 Incremento de Votación por preferencia, definir una ordenación
+
 Para realizar este incremento hemos tenido que realizar varias operaciones, para empezar, hemos implementado cambios en el modelo de voting(models.py). La primera acción que hemos realizado ha sido muy similar a la de nuestro primer incremento, el incremento de votación si/no, creado un atributo “preferences” a la clase “Question”, este atributo será un boolean, que en principio estará establecido como “false”. Si este atributó es “false”, no afectará en nada. Sin embargo, si este atributo está en “true” porque lo hayamos marcado en la votación, procedemos a rellenar las opciones de la misma forma en la que haríamos una votación normal. La diferencia con respecto a una votación normal es que, al proceder con la votación, una vez esté ya un usuario añadido en el censo de la votación y la votación este empezada, en vez de salirnos un formulario tipo “radio” nos saldrá una forma de votar en la cual podremos elegir por preferencia las distintas opciones. La segunda acción que hemos realizado ha sido, en el booth.html, hemos puesto un condicional para que si el atributo “preferences” está marcado como “false” se ejecute una votación normal, y si el campo “preferences” está marcado como “true” se ejecute la forma de votar por preferencia.
 
 -Restricción de votación por preferencia y votación si/no
+
 Tenemos una validación que impida que se pueda realizar una pregunta por preferencia y una pregunta si/no a la vez, es decir, que ambos atributos(sino y preferences) estén marcados como “true”, ya que no tendría mucho sentido el hecho de votar por preferencia las opciones “si” y “no”.
 
 Aparte de realizar estos incrementos hemos seguido un desarrollo guiado por pruebas. Esto es debido a que el coste de un error de un proyecto aumenta exponencialmente conforme avanza el desarrollo del proyecto, por lo tanto, hemos realizado pruebas desde el primer momento. En nuestro caso hemos realizado pruebas unitarias de prácticamente todo lo que se ha desarrollado. Estas nos han servido para comprobar el correcto funcionamiento de nuestro proyecto. También fue necesario modificar algunas pruebas ya creadas en la aplicación, debido a que cambios en las relaciones los dejaron anticuados. Para realizar estos tests hemos trabajado sobre los incrementos realizados de votación si/no, preguntas múltiples y preguntas por preferencias, realizando también tests que incluyeran más de una funcionalidad para asegurarnos de la correcta integración de las distintas funcionalidades.
@@ -63,9 +65,11 @@ Para este incremento hemos realizado varios tests, entre ellos tenemos un test e
 
 
 Tests incremento de varias preguntas en la misma votación 
+
 Hemos realizado varios tests para realizar este incremento, entre estos tenemos  un test en el que creamos dos preguntas y se las añadimos a una sola votación, y comprobaremos que se crea bien la votación y que el número de preguntas seleccionadas es 2. Otro test que hemos realizado ha sido uno en el que creamos 3 preguntas, cada una con un tipo de forma de voto, una será normal, con el formulario tipo “radio”, otra será de voto por preferencia y otra será de voto si/no, y comprobaremos que el número de preguntas sea 3. 
 
 Tests incremento de votación por preferencia, definir una ordenación
+
 Para este incremento, hemos hecho numerosos tests, entre los cuales tenemos un test en el que simplemente creamos una pregunta por preferencia (marcando el campo “preferences” para que esté con valor “true”) y comprobamos que se guarde el valor true y un test en el que ponemos el campo preferences como false y luego lo cambiamos a true y comprobamos que el cambio esté guardado y el valor sea “true”.
 
 
