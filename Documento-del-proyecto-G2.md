@@ -101,6 +101,7 @@ Para ello, primero es necesario determinar la cifra electoral de cada lista. Est
 Este proceso se repite hasta que están todos los escaños repartidos.
 Países que han usado este método son Italia en las elecciones parlamentaria entre 1956 y 1991, Ecuador desde 2004 y en la comunidad de Cataluña se usó en después de las elecciones autonómicas de 2021
 
+ * **Método de Hamilton**: El Método de Hamilton o Método de Vinton es un método que se emplea para repartir los escaños de un Parlamento o Asamblea. Se trata de un método no proporcional, ya que dependiendo de la provincia se necesitará un número diferente de votos para obtener un escaño. Funciona de la siguiente forma: Se reparten los escaños de manera proporcional al número de votos de cada participante. Una vez repartidos, lo normal es que sobren escaños. Para estos sobrantes, los vamos repartiendo en base al resto de votos de cada uno de los participantes en la votación.
 
  * **Método de Huntington Hill**: El método de reparto de Huntington-Hill asigna escaños al encontrar un divisor D modificado tal que el cociente de prioridad de cada distrito (su población dividida por D ), utilizando la media geométrica de la cuota inferior y superior para el divisor, arroje el número correcto de escaños que minimiza las diferencias porcentuales en el tamaño de los distritos electorales. 
 Cuando se visualiza como un sistema electoral proporcional , es efectivamente un método de promedios más altos de representación proporcional de listas de partidos en el que los divisores están dados por { D = { sqrt {n (n + 1)}}} , siendo n el número de escaños que se asigna actualmente a un estado o partido en el proceso de reparto (la cuota inferior) y n  + 1 es el número de escaños que tendría el estado o partido si se le asignara a la lista del partido (la cuota superior ). Aunque ninguna legislatura utiliza este método de distribución para asignar escaños a los partidos después de una elección, se consideró para las elecciones de la Cámara de los Lores en virtud del desafortunado proyecto de ley de reforma de la Cámara de los Lores .
@@ -132,6 +133,12 @@ Solo hemos tenido que añadir en el modelo de visualización los atributos que p
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+
+Para la organización de la integración, elegimos a un coordinador. Su trabajo es hablar con el resto de grupos de la integración, y luego transmitir al equipo lo que se haya hablado con ellos. Así reducimos la cantidad de conflictos que puedan surgir y tenemos un medio de comunicación muy claro.
+
+Para el despliegue de la aplicación, utilizamos Heroku. Este servicio se encarga de desplegar la aplicación directamente desde GitHub cada vez que se modifica la rama de master. Escogimos este servicio debido a que es gratuito, y además funciona con Git Actions, lo cual facilita el trabajo.
+
+Una vez se ha desplegado la aplicación, comenzamos con el análisis del código y los tests. Esto lo hacemos con un workflow en Git Actions, el cual buildea el sistema, ejecuta los tests, y analiza el código mediante Codacy. Nuevamente, esto se ejecuta cuando hay un cambio en la rama de master.
 
 Para la contabilización de horas, hemos utilizado la herramienta clockify. Esta funciona como un contador de tiempo que se activa cuando el usuario lo pulsa manualmente. También, en caso de que a algún miembro se le haya olvidado activarlo algún día, siempre se puede poner manualmente la fecha y las horas. Además de contar horas, puedes crear proyectos y asignarle una tarea a esas horas. La herramienta incluye un sistema que permite sacar reportes y gráficas de todo el proyecto y de los miembros que tú escojas en varios formatos.
 
