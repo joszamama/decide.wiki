@@ -3,6 +3,7 @@
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | José Antonio Zamudio Amaya  | 32 | 49 | +1800  | 0  | 9  | Entorno CICD opensource  |
+| José Antonio Zamudio Amaya  | 53 | 19 | +1163 -716  | 9  | 9 implementadas, 14 creadas  | Login con correo electrónico, realización del registro de usuarios y primera versión de acceso a votos desde el perfil del usuario, mostrando la primera votación asociada, accediendo con ella a cabina. Despliegue de decide con docker.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
@@ -10,9 +11,20 @@
     Decide-part-mulhacen-2: breve descripción de la integración
     Decide-part-mulhacen-3: breve descripción de la integración
 
-### Resumen ejecutivo (800 palabras aproximadamente)
+### Resumen ejecutivo
 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+El equipo G1 ha sido el encargado de implementar la parte de autenticación de la plataforma de voto electrónico, así como su integración con cabina, pudiendo ejercer de esta forma el voto. El objetivo se ha conseguido con la creación de un nuevo módulo, el cual, contiene una vista principal la cual nos permitirá autenticarnos de diferentes formas.
+
+La primera de ellas trata de un inicio de sesión tradicional en la que al usuario se le pedirá una dirección correo y una contraseña. Estos datos deberán haber sido previamente registrados mediante la página de registro, en la cual, el usuario deberá introducir un nombre de usuario, la dirección de correo previamente mencionada y una contraseña. Estas dos vistas se han conseguido mediante haciendo uso de formularios y vistas que nos permitían tener un control de los datos y almacenarlos, así como archivos HTML que permiten obtener la interfaz gráfica de cara al usuario. Otra forma diferente de autenticación es haciendo uso de Google o de las redes sociales Twitter, Facebook y Twitch, que mediante el uso de APIs, su configuración y sus respectivas llamadas en los distintos archivos permiten al usuario disfrutar esta funcionalidad.
+
+Una vez autenticado el usuario el sistema los redigirá a su perfil en el cual se encontrarán en primer lugar sus datos, así como un botón que redigirá una vista donde podrá actualizar su dirección de correo y contraseña, así como, una serie de botones por cada una de las diferentes votación a las que estuviera asociado. Estos enlaces comunican con cabina, desde donde podrán ejecutar su voto.
+
+Para el desarrollo de lo anteriormente descrito se han seguido una estrategia de ramas, la cual, desde máster extendía a una rama develop, que se dividía en 3 ramas por cada grupo. Estas subramas contenían otra rama develop con sus respectivas ramas destinadas a crear funcionalidades y demás pruebas. También se ha seguido una estrategia de commits la cual se puede encontrar el documento cuyo nombre lo indica, así como, una gestión de incidencias, la cual se describe en el correspondiente documento.
+
+Con respecto a las pruebas, estas son de tipo funcionales unitarias, donde se ha hecho uso de Selenium, comprobando con un cierto nivel de detalle las distintas partes que componen nuestra parte del sistema. Las técnicas de diseño de casos de prueba que hemos seguido en el proyecto son Particiones equivalentes dividiendo el espacio de prueba en clases equivalentes y Pair-wise y error conocido.
+
+Un usuario podrá acceder y disfrutar de la aplicación de diferentes formas. La primera es desplegando en un dispositivo local, también podrá desplegarlo con Docker, así como también tendrá acceso a una url donde el proyecto se ha desplegado en Heroku y accediendo a una rapsberry donde mediante el uso de Jenkins permite el acceso a la aplicación.
+
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 
