@@ -185,7 +185,19 @@ debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 
 ### Ejercicio de propuesta de cambio
 
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+## Implementar un nuevo método de conteo de votos.
+Pasos para realizar el ejercicio:
+Para seguir nuestro proceso de integración, gestión de código e incidencias en primer lugar se debe crear una Issue que incluya detalladamente el método a implementar. Se creará una rama con el nombre feature(Nombre del metodo) en el que se realizará la implementación.
+Esta debe incluir el código del método en el archivo views.py de postproc, éstos métodos reciben los datos recogidos al crear una votación y en nuestro proyecto ya tienen definido un parámetro número de escaños, por lo que al realizar el postprocesado de una votación utilizaremos la votación en sí, los votos obtenidos por cada opción, el número de escaños y el tipo de votación elegida.
+Para que esta opción al crear una votación este disponible, a continuación hay que añadir este tipo a la clase Voting dentro del archivo models.py en la carpeta de voting.
+El código generado se subirá a esta rama haciendo git commit.
+Una vez realizados estos cambios si se corre esta rama localmente ya será posible acceder a una votación y cambiar el método de conteo al nuevo elegido.
+A continuación se crea una rama nueva llamada test(nombre del método) donde se realizarían los tests necesarios para cubrir el máximo de opciones y limites posibles conocidos para este método en concreto, como pueden ser: número muy bajo de votos o escaños, número muy alto, etc.
+Los tests unitarios se realizarían dentro del archivo tests.py de la carpeta postproc, al ser un método de postprocesado.
+El código generado para los test se subiría a esta rama y se realizarían las pruebas en el entorno local haciendo ./manage.py test postproc (-v 2 si queremos una salida en texto de consola).
+Una vez confirmados los cambios realizados tanto en la rama de feature como en la rama de tets se procedería a realizar un merge de ambas ramas en la rama de feat(postproc) donde se encuentran todos los cambios realizados sobre este módulo de la aplicación.
+A continuación se realizaría un mergeo de esta rama a la rama master, lo que a través de la API de github actions lanzaría a continuación los trabajos de build y deploy especificados para heroku, pudiendon ver de esta manera desde este panel de github si han tenido éxito, por lo que se habría implementado correctamente.
+
 
 ### Conclusiones y trabajo futuro
 
