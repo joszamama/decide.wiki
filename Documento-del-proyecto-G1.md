@@ -41,7 +41,7 @@ Herramientas opcionales:
 (Para poder desplegar la aplicación deberemos tener instalado Ubuntu y cumplir una serie de pasos para que funcione el sistema al completo)
 
 
-### Arranque del sistema:
+### Arranque del sistema
 
 1. Clonamos el repositorio https://github.com/joszamama/decide en nuestra máquina.
 2. Con la terminal accedemos al directorio donde la hayamos descargado, y creamos un entorno virtual con los siguientes pasos:
@@ -66,7 +66,7 @@ Ahora ya podemos realizar todos los ajustes y cambios necesarios al proyecto dec
 Hemos convertido una raspberry en un servidor CICD al que nos conectamos desde VNCViewer. He creado una guía de instalación y configuración del entorno en: 
 
 ***
-[Guía Raspberry](https://1984.lsi.us.es/wikiegc/index.php/Gu%C3%ADa_para_la_Instalaci%C3%B3n_de_eNtorno_de_CI/CD_en_Rasperry_Pi)
+[Guía Raspberry](https://1984.lsi.us.es/wiki-egc/index.php/Gu%C3%ADa_para_la_Instalaci%C3%B3n_de_entorno_de_CI/CD_en_Rasperry_Pi)
 ***
 
 Lo que hace este sistema es que a través de un webhook en GitHub detecta automáticamente los push, merges y pull requests que se hacen al repositorio en las ramas G1, G2, G3 y master. Se baja el proyecto de la rama correspondiente y se buildea y se pasan los tests correspondientes a cada una de las ramas.
@@ -78,7 +78,7 @@ Lo que hace este sistema es que a través de un webhook en GitHub detecta autom�
 
 Además, con la ayuda de la herramienta NGROK hemos desplegado G1 y Master en Heroku. 
 
-### Despliegue de las prácticas:
+### Despliegue de las prácticas
 
 Para desplegar el proyecto en Heroku y Docker se han realizado la guía íntegra de las prácticas 4 y 6, y los archivos relevantes de configuración son los siguientes:
 
