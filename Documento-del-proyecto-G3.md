@@ -2,12 +2,12 @@
 
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Brenes Lozano, Francisco José  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Luna Atienza, Ismael  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Paz Rivera, Roberto  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Sánchez González, Rodrigo   | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Rodríguez Terrón, Gonzalo  | Content Cell  | 3  | 196  | 6  | 1  | Implementación del método D’Hont para el recuento de votos y sus correspondientes tests.  |
-| TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
+| Brenes Lozano, Francisco José  | 16  | 6  | 161  | 7  | 0  | Implementación de la funcionalidad de Respuesta Si/No y sus correspondientes tests  |
+| Luna Atienza, Ismael  | 15  | 4  | 155  | 2  | 0  | Implementación de la funcionalidad de Preguntas por Preferencia y sus correspondientes tests  |
+| Paz Rivera, Roberto  | 14  | 1  | 138  | 3  | 0  | Implementación de la funcionalidad de Respuestas Múltiples y sus correspondientes tests  |
+| Sánchez González, Rodrigo   | 15  | 4  | 412  | 3  | 0  | Implementación de la funcionalidad de Preguntas por Preferencia y sus correspondientes tests  |
+| Rodríguez Terrón, Gonzalo  | 16  | 10  | 222 | 2  | 0  | Implementación de la funcionalidad de Respuestas Múltiples y sus correspondientes tests  |
+| TOTAL | 46 | 25 | 1088 |	17 | 0 | Se han añadido nuevas funcionalidades a las votaciones como las respuestas múltiples, las preguntas ordenadas por preferencia y la respuesta si/no |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
