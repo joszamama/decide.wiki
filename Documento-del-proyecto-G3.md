@@ -94,7 +94,7 @@ Hemos usado Jenkins para la automatización de test. Una vez que los cambios era
 Hemos usado Codacy para el análisis de calidad del código. Una vez que se va a realizar un pull request de develop a master, antes de confirmar la pull request se presenta un resumen del código subido que se mergeará con master, mostrando en un pequeño de resumen distintos fallos de código que van desde bad smells hasta fallos críticos como usar una entidad antes de definirla.
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo 
 
 Para llevar a cabo este proyecto, hemos usado varias aplicaciones para el correcto funcionamiento y despliegue de nuestra aplicación. En primer lugar, para la instalación de Ubuntu, hemos usado particiones de disco duro, ya sea usando discos externos o el interno, ya que es la forma más óptima de realizar la instalación de Ubuntu, para que luego las aplicaciones funcionen correctamente. Una vez instalado Ubuntu en nuestros equipos, pasamos a instalar el proyecto de decide y comprobar que funcionan a la perfección, tanto el proyecto como la base de datos correspondientes. 
 
