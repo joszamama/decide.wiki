@@ -58,4 +58,14 @@ Tener una rama master, de esta hereda develop, y de de develop tenemos las ramas
 
    - Acuerdo 2021-03-02: Decidimos coger la cita de la M02 en el horario de las 9:30.
 
+## ACTA 2021-04
+- Asistentes: Todos los integrantes del equipo.
+ - Acuerdos tomados:
+   - Acuerdo 2021-04-01: Decidimos crearnos un nuevo repositorio para realizar todo el proceso de despliegue de la aplicación en Heroku.
 
+## ACTA 2021-05
+- Asistentes: Todos los integrantes del equipo.
+ - Acuerdos tomados:
+   - Acuerdo 2021-03-05: Establecimos la manera en la que íbamos a enseñar todo lo desarrollado en la M03.
+
+   - Acuerdo 2021-03-02: Decidimos coger la cita de la M03 en el horario de las 9:00.
