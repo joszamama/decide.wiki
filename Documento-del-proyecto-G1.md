@@ -3,7 +3,7 @@
 | Miembro del Equipo  | Horas | Commits  | LoC | Test  | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | José Antonio Zamudio Amaya  | 32 | 49 | +1800  | 0  | 9  | Entorno CICD opensource  |
-| José Antonio Zamudio Amaya  | 53 | 19 | +1163 -716  | 9  | 9 implementadas, 14 creadas  | Login con correo electrónico, realización del registro de usuarios y primera versión de acceso a votos desde el perfil del usuario, mostrando la primera votación asociada, accediendo con ella a cabina. Despliegue de decide con docker.  |
+| José Antonio Domínguez Quinta  | 53 | 19 | +1163 -716  | 9  | 9 implementadas, 14 creadas  | Login con correo electrónico, realización del registro de usuarios y primera versión de acceso a votos desde el perfil del usuario, mostrando la primera votación asociada, accediendo con ella a cabina. Despliegue de decide con docker.  |
 | TOTAL | tHH | tXX | tYY |	tZZ | tII | Descripción breve |
 
 ### Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
