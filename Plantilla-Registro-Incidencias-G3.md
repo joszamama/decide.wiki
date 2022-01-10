@@ -17,7 +17,7 @@
 * Descripción: Al traerme la rama master del repositorio y hacer migrate salta un error.
 * Recreación:
   * 1- Clonar repositorio en mi directorio local
-  * 2- Checkout master
+  * 2- cd decide/decide
   * 3- Ejecutar comando ./manage.py migrate
   * 4- Aparición del error
 * Grupo: G3
